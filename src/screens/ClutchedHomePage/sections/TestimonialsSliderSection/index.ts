@@ -1,0 +1,1 @@
+export { TestimonialsSliderSection } from "./TestimonialsSliderSection";

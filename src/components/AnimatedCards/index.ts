@@ -1,0 +1,1 @@
+export { AnimatedCards } from "./AnimatedCards";

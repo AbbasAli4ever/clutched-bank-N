@@ -1,0 +1,408 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: "Bebas Neue";
+    src: url("/fonts/BebasNeue.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "Test Domaine Display Condensed";
+    src: url("/fonts/TestDomaineDisplayCondensed-XB.otf") format("opentype");
+    font-weight: 900;
+    font-style: normal;
+  }
+}
+
+@layer utilities {
+  .font-bebas-neue {
+    font-family: "Bebas Neue", sans-serif;
+  }
+
+  .font-domaine-display {
+    font-family: "Test Domaine Display Condensed", serif;
+  }
+}
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --app-accent: rgba(247, 157, 255, 1);
+  --c-4c-4c-4: rgba(196, 196, 196, 1);
+  --caption-font-family: "DM Sans", Helvetica;
+  --caption-font-size: 18px;
+  --caption-font-style: normal;
+  --caption-font-weight: 500;
+  --caption-letter-spacing: 0px;
+  --caption-line-height: 28px;
+  --card-h1-font-family: "Inter", Helvetica;
+  --card-h1-font-size: 24px;
+  --card-h1-font-style: normal;
+  --card-h1-font-weight: 700;
+  --card-h1-letter-spacing: 0px;
+  --card-h1-line-height: 130%;
+}
+
+:root {
+  --animate-spin: spin 1s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-fade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) infinite linear;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 8s infinite;
+}
+
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes image-glow {
+  0% {
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+  }
+
+  10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.99);
+  }
+
+  to {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% - var(--shimmer-width)) 0;
+  }
+
+  30%,
+  60% {
+    background-position: calc(100% + var(--shimmer-width)) 0;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: transparent;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+
+    --accent: 216 34% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 215 20.2% 65.1%;
+
+    --border: 216 34% 17%;
+    --input: 216 34% 17%;
+
+    --card: transparent;
+    --card-foreground: 213 31% 91%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 1.2%;
+
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 216 34% 17%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    overscroll-behavior-y: none;
+  }
+
+  /* GPU Acceleration for smooth rendering */
+  img, video {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+
+  /* Optimize animations for 60fps */
+  .moving-border::before,
+  .card-moving-border::before {
+    will-change: transform;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+}
+
+/* ---- Moving Border Base ---- */
+.moving-border {
+  position: relative;
+  overflow: hidden;
+}
+
+.moving-border:hover {
+  overflow: visible;
+}
+
+.moving-border::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 30%;
+  transform-origin: top center;
+  z-index: 0;
+  will-change: transform;
+
+  /* Default gradient */
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    white 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+
+  /* Default size – overridden by width classes */
+  height: 300px;
+  width: 200px;
+
+  opacity: 1;
+
+  animation: movingBorderRotate 5s linear infinite;
+}
+
+.moving-border:hover::before {
+  opacity: 0;
+  transition-delay: 0s;
+}
+
+.moving-border:not(:hover)::before {
+  transition-delay: 0.3s;
+}
+/* ---- Speed Utilities ---- */
+.speed-slow::before {
+  animation-duration: 8s;
+}
+
+.speed-normal::before {
+  animation-duration: 5s;
+}
+
+.speed-fast::before {
+  animation-duration: 2.5s;
+}
+
+/* ---- Width Utilities ---- */
+.border-thin::before {
+  width: 40px;
+}
+
+.border-medium::before {
+  width: 60px;
+}
+
+.border-thick::before {
+  width: 120px;
+}
+
+@keyframes movingBorderRotate {
+  from {
+    transform: translate(0) rotate(0deg);
+  }
+  to {
+    transform: translate(0) rotate(360deg);
+  }
+}
+
+/* ---- Moving Border Base ---- */
+.card-moving-border {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-moving-border::before {
+   content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 25%;
+  transform-origin: top center;
+  z-index: 0;
+  will-change: transform;
+
+  /* Default gradient */
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    white 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+
+  /* Default size – overridden by width classes */
+  height: 500px;
+  width: 300px;
+
+  opacity: 1;
+
+  animation: movingBorderRotate 5s linear infinite;
+}
+
+/* ---- Speed Utilities ---- */
+.card-speed-slow::before {
+  animation-duration: 8s;
+}
+
+.card-speed-normal::before {
+  animation-duration: 5s;
+}
+
+.card-speed-fast::before {
+  animation-duration: 2.5s;
+}
+
+/* ---- Width Utilities ---- */
+.card-border-thin::before {
+  width: 40px;
+}
+
+.card-border-medium::before {
+  width: 80px;
+}
+
+.card-border-thick::before {
+  width: 120px;
+}
+
+
+
+.mask-text {
+  -webkit-mask-image: linear-gradient(#000, #000);
+          mask-image: linear-gradient(#000, #000);
+  -webkit-mask-size: contain;
+          mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+}

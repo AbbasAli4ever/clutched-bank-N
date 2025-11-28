@@ -1,0 +1,1 @@
+export { KYCSection } from "./KYCSection";
