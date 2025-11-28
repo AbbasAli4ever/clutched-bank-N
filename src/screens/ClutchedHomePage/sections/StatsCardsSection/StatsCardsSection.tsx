@@ -32,9 +32,9 @@ export const StatsCardsSection = (): JSX.Element => {
   return (
     <div
       ref={sectionRef}
-      className="flex items-start gap-8 px-0 py-40 w-full max-w-[1280px]"
+      className="flex flex-col lg:flex-row items-start gap-6 md:gap-8 px-4 sm:px-6 md:px-8 lg:px-6 py-20 md:py-32 xl:py-40 w-full max-w-[1280px]"
     >
-      <div className="flex flex-col w-[409.33px] items-start gap-8">
+      <div className="flex flex-col w-full lg:w-[409.33px] items-start gap-6 md:gap-8">
         <Card className="w-full h-[400px] bg-white rounded-[30px] overflow-hidden border-0" data-aos="fade-up" data-aos-duration="1200">
           <CardContent className="relative w-full h-full p-0">
             <div className="absolute top-0 left-0 w-full h-full bg-[#f1ecdb] rounded-[30px]" />
@@ -77,10 +77,10 @@ export const StatsCardsSection = (): JSX.Element => {
         </div>
       </div>
 
-      <div className="w-[409.33px]" data-aos="zoom-in" data-aos-duration="1500">
+      <div className="w-full lg:w-[409.33px]" data-aos="zoom-in" data-aos-duration="1500">
         <div className="rounded-[36px] p-[6px] bg-[linear-gradient(to_bottom_left,#F2ECDB,#999999)]">
           <video
-            className="w-full h-[632px] rounded-[30px] object-cover"
+            className="w-full h-[400px] md:h-[500px] lg:h-[632px] rounded-[30px] object-cover"
             autoPlay
             loop
             muted
@@ -91,7 +91,7 @@ export const StatsCardsSection = (): JSX.Element => {
         </div>
       </div>
 
-      <div className="flex flex-col w-[409.33px] items-start gap-8">
+      <div className="flex flex-col w-full lg:w-[409.33px] items-start gap-6 md:gap-8">
         <div className="card-moving-border w-full rounded-[30px] speed-normal px-[1px] pt-[1px] pb-[0px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="100">
           <Card className="w-full h-[200px] rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">

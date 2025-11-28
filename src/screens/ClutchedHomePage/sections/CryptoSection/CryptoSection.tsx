@@ -91,15 +91,15 @@ export const CryptoSection = (): JSX.Element => {
   }, []);
 
   return (
-    <div className="flex items-center gap-12 px-20 py-[200px]">
-      <div className="w-[616px] flex flex-col items-start gap-8" data-aos="fade-right" data-aos-duration="700">
+    <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-12 px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-20 md:py-32 xl:py-[200px]">
+      <div className="w-full lg:w-[616px] flex flex-col items-start gap-6 md:gap-8" data-aos="fade-right" data-aos-duration="700">
         <TextFade direction="up" className="flex flex-col items-start w-full gap-3">
-          <h2 className="w-[433px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-[46px] tracking-[0.46px] leading-[51.4px]">
+          <h2 className="w-full max-w-[433px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-3xl md:text-4xl xl:text-[46px] tracking-[0.46px] leading-tight md:leading-[51.4px]">
             Crypto
             <br />
             Infrastructure Built In
           </h2>
-          <p className="w-[518px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-xl tracking-[0] leading-7">
+          <p className="w-full max-w-[518px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base md:text-lg xl:text-xl tracking-[0] leading-6 md:leading-7">
             Seamlessly convert between fiat and crypto directly inside your
             Clutched account.Trade Bitcoin, Ethereum, USDC, and USDT with
             institutional-grade security through Fireblocks.
@@ -107,23 +107,23 @@ export const CryptoSection = (): JSX.Element => {
         </TextFade>
 
         <TextFade direction="up">
-          <div className="flex items-start gap-5">
-            <SolidButton>Open Account</SolidButton>
-            <OutlinedButton>
+          <div className="flex flex-col sm:flex-row items-start gap-4 sm:gap-5 w-full sm:w-auto">
+            <SolidButton className="w-full sm:w-auto">Open Account</SolidButton>
+            <OutlinedButton className="w-full sm:w-auto">
               Contact Sales
             </OutlinedButton>
           </div>
         </TextFade>
       </div>
-      <div className="relative" data-aos="fade-left" data-aos-duration="700" data-aos-easing="ease-out-cubic">
+      <div className="relative w-full lg:w-auto" data-aos="fade-left" data-aos-duration="700" data-aos-easing="ease-out-cubic">
       <div
           ref={glowRef}
           className="absolute inset-0 bg-[#7a653d] rounded-full blur-[150px] opacity-50"
         ></div>
       <div className="card-moving-border rounded-[30px] speed-normal p-[2px] relative">
-        
+
         <Card
-          className="flex flex-col w-[616px] items-end gap-6 p-12 rounded-[30px] relative z-10"
+          className="flex flex-col w-full lg:w-[616px] items-end gap-6 p-6 md:p-8 xl:p-12 rounded-[30px] relative z-10"
           style={{
             background: `linear-gradient(to bottom, rgba(4, 4, 6, 1) 0%, rgb(31, 26, 15,1) 50%, rgba(4, 4, 6, 1) 100%)`,
           }}

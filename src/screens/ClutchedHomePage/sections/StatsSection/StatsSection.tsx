@@ -2,7 +2,7 @@ import React from "react";
 import { Button } from "../../../../components/ui/button";
 import { TextFade } from "@/components/animation/TextFade";
 
-export const GetStartedSection = (): JSX.Element => {
+export const StatsSection = (): JSX.Element => {
   return (
     <section className="relative flex h-[60vh] w-[100%] items-center justify-center">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1232px] h-[272px] blur-[100px] [background:conic-gradient(from_180deg_at_50%_50%,rgba(27,23,7,0.37)_0%,rgba(251,213,0,0.37)_21%,rgba(213,255,144,0.37)_33%,rgba(252,222,51,0.37)_45%,rgba(255,236,91,0.37)_55%,rgba(111,229,187,0.37)_66%,rgba(157,237,255,0.37)_72%,rgba(11,7,27,0.37)_100%)] opacity-50 pointer-events-none" />

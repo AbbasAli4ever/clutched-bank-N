@@ -5,7 +5,6 @@ import { FooterSection } from "./sections/FooterSection";
 import { NavigationSection } from "./sections/NavigationSection";
 import { ServicesSection } from "./sections/ServicesSection/ServicesSection";
 import { StatsSection } from "./sections/StatsSection";
-import { GetStartedSection } from "./sections/StatsSection/StatsSection";
 
 export const ClutchedHomePage = (): JSX.Element => {
   return (
@@ -22,7 +21,7 @@ export const ClutchedHomePage = (): JSX.Element => {
       </section>
       <ServicesSection />
 
-       <GetStartedSection />
+        <StatsSection />
       <FooterSection />
     </main>
   );

@@ -234,12 +234,14 @@
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
   }
 
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
     overscroll-behavior-y: none;
+    overflow-x: hidden;
   }
 
   /* GPU Acceleration for smooth rendering */

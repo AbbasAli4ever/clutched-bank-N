@@ -87,9 +87,9 @@ export const GridSection = (): JSX.Element => {
     };
   }, []);
   return (
-    <div  ref={sectionRef} className="inline-flex items-start w-full gap-8 px-20 py-40">
-      <div className="flex w-full max-w-[1291.67px] mx-auto items-start gap-8">
-        <div className="flex flex-col w-[409px] h-[632px] items-start gap-8">
+    <div  ref={sectionRef} className="inline-flex items-start w-full gap-6 md:gap-8 px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-20 md:py-32 xl:py-40">
+      <div className="flex flex-col lg:flex-row w-full max-w-[1291.67px] mx-auto items-start gap-6 md:gap-8">
+        <div className="flex flex-col w-full lg:w-[409px] h-auto lg:h-[632px] items-start gap-6 md:gap-8">
           <Card className="justify-center border border-[#424549] self-stretch w-full h-[65%] rounded-[20px] flex flex-col items-center gap-6 p-6 [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]" data-aos="fade-right" data-aos-duration="1200">
             <CardContent className="flex flex-col w-full gap-6 p-0">
               <div className="inline-flex items-center justify-center gap-[11.63px]">
@@ -158,15 +158,15 @@ export const GridSection = (): JSX.Element => {
           </Card>
         </div>
         </div>
-<div className="rounded-[36px] p-[6px] bg-[linear-gradient(to_bottom_left,#F2ECDB,#999999)]" data-aos="zoom-in" data-aos-duration="1500">
+<div className="rounded-[36px] p-[6px] bg-[linear-gradient(to_bottom_left,#F2ECDB,#999999)] w-full lg:w-auto" data-aos="zoom-in" data-aos-duration="1500">
         <img
-          className="w-[400px] h-[632px] rounded-[30px] object-cover"
+          className="w-full lg:w-[400px] h-[400px] md:h-[500px] lg:h-[632px] rounded-[30px] object-cover"
           alt="Rectangle"
           src="/FeatureSection/rectangle-34624552.png"
         />
 </div>
 
-        <div className="flex flex-col w-[409.33px] h-[632px] items-start gap-8">
+        <div className="flex flex-col w-full lg:w-[409.33px] h-auto lg:h-[632px] items-start gap-6 md:gap-8">
               <div className="card-moving-border w-full h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="100">
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">

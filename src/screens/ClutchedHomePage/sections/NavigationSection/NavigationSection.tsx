@@ -8,7 +8,7 @@ import { TextFade } from "@/components/animation/TextFade";
 export const NavigationSection = (): JSX.Element => {
   return (
     <section className="relative w-full">
-      
+
 
       <img
         className="absolute left-0 w-full top-10"
@@ -28,28 +28,28 @@ export const NavigationSection = (): JSX.Element => {
         src="/ellipse-6.svg"
       />
 
-      <div className="relative z-10 flex flex-col items-center gap-[50px] max-w-[943px] mx-auto px-4">
-        <div className="flex flex-col items-center w-full gap-5 mt-64">
+      <div className="relative z-10 flex flex-col items-center gap-8 md:gap-[50px] w-full max-w-[943px] mx-auto px-4 sm:px-6 md:px-8">
+        <div className="flex flex-col items-center w-full gap-4 mt-32 md:gap-5 sm:mt-40 md:mt-52 xl:mt-64">
           <TextFade direction="up">
-            <h1 className="w-full max-w-[672px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-black text-transparent text-7xl text-center tracking-none leading-[72.8px] pb-2">
+            <h1 className="w-full max-w-[672px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-black text-transparent text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-center tracking-none leading-tight md:leading-[72.8px] pb-2">
               The Era Of Outdated Banking Is Over
             </h1>
           </TextFade>
 
           <TextFade direction="up">
-            <p className="w-full max-w-[850px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-2xl text-center tracking-[-0.40px] leading-[38.4px]">
+            <p className="w-full max-w-[850px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base sm:text-lg md:text-xl xl:text-2xl text-center tracking-[-0.40px] leading-relaxed md:leading-[38.4px]">
               Bank and crypto, finally together. Ditch the juggling act. See,
-              <br />
+              <br className="hidden md:block" />
               send, &amp; receive all your money with a single, unified app.
             </p>
           </TextFade>
         </div>
 
         <TextFade direction="up">
-          <div className="inline-flex items-start gap-5">
-            <SolidButton>Open Account</SolidButton>
+          <div className="flex flex-col items-center w-full gap-4 sm:flex-row sm:items-start sm:gap-5 sm:w-auto">
+            <SolidButton className="w-full sm:w-auto">Open Account</SolidButton>
 
-            <OutlinedButton>
+            <OutlinedButton className="w-full sm:w-auto">
               Contact Sales
             </OutlinedButton>
           </div>

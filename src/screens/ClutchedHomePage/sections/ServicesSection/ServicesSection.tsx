@@ -11,12 +11,12 @@ export const ServicesSection = (): JSX.Element => {
   return (
     <section className="flex flex-col items-center justify-center w-full" data-aos="fade-up" data-aos-duration="1000">
       <StatsCardsSection />
-      <FeaturesSection />
-      <CryptoSection />
+     <FeaturesSection />
+        <CryptoSection />
       <ClutchedAnimSection />
       <UseCasesSection />
       <TestimonialsSliderSection />
-      <PricingSection />
+      <PricingSection /> 
     </section>
   );
 };

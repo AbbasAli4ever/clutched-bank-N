@@ -31,10 +31,10 @@ const legalLinks = [
 export const FooterSection = (): JSX.Element => {
   return (
     <footer className="relative flex flex-col items-center justify-center w-full max-w-[1450px] mx-auto overflow-hidden">
-      <div className="flex flex-col md:flex-row w-full items-start gap-10 md:gap-40 p-8 md:p-20 border-b border-[#1e1e1e]" data-aos="fade-up" data-aos-duration="1200">
-        <div className="flex flex-col items-start flex-1 gap-10">
+      <div className="flex flex-col md:flex-row w-full items-start gap-10 md:gap-20 lg:gap-40 p-6 sm:p-8 md:p-12 xl:p-20 border-b border-[#1e1e1e]" data-aos="fade-up" data-aos-duration="1200">
+        <div className="flex flex-col items-start flex-1 gap-6 md:gap-10">
           <img
-            className="w-[260px]"
+            className="w-[180px] sm:w-[220px] xl:w-[260px]"
             alt="Clutched Bank Logo"
             src="/subtraction-5-1-1.svg"
           />
@@ -135,7 +135,7 @@ export const FooterSection = (): JSX.Element => {
         </TextFade>
       </div>
 
-      <div className="w-full h-[96.38%] bg-[linear-gradient(108deg,rgba(9,8,17,1)_0%,rgba(255,255,255,1)_48%,rgba(9,8,17,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] opacity-10 [font-family:'SF_Pro-Black',Helvetica] font-black text-transparent text-[290.9px] text-center tracking-[-20px] leading-[336.5px] whitespace-nowrap">
+      <div className="w-full h-auto bg-[linear-gradient(108deg,rgba(9,8,17,1)_0%,rgba(255,255,255,1)_48%,rgba(9,8,17,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] opacity-10 [font-family:'SF_Pro-Black',Helvetica] font-black text-transparent text-[80px] sm:text-[120px] md:text-[180px] lg:text-[240px] xl:text-[290.9px] text-center tracking-[-10px] md:tracking-[-20px] leading-tight xl:leading-[336.5px] overflow-hidden">
         CLUTHED
       </div>
     </footer>
