@@ -2,6 +2,8 @@ import React, { useLayoutEffect, useMemo, useRef } from "react";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { gsap } from "gsap";
 import { TextFade } from "@/components/animation/TextFade";
+import Lottie from "lottie-react";
+import AIPower from "../../../../../public/Animations/AIPower.json"
 
 export const FeaturesSection = (): JSX.Element => {
   return (
@@ -34,7 +36,7 @@ export const FeaturesSection = (): JSX.Element => {
 };
 
 const FeatureCardStub = () => (
-  <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[300px] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
+  <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
 
     <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
       <CardContent className="relative w-full h-full p-0 rounded-[30px]">
@@ -50,15 +52,21 @@ const FeatureCardStub = () => (
               loading="lazy"
             />
             <div className="absolute top-[calc(50.00%_-_49px)] left-[calc(50.00%_-_48px)] w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
-            <div className="w-[90%] h-44 bg-[url(/mask-group-1.png)] bg-[100%_100%]" />
+            {/* Animation */}
+            <Lottie
+        animationData={AIPower}
+        loop={true}
+        autoplay={true}
+        className="w-full"
+      />
           </div>
           <div className="flex mr-[0.3px] flex-1 max-h-[185px] flex-col w-full items-start gap-6 pt-0 pb-6 px-6">
             <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
             <TextFade direction="up" className="flex flex-col items-start self-stretch w-full gap-2">
-              <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-2xl tracking-[0] leading-[31.2px]">
+              <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-xl sm:text-2xl tracking-[0] leading-[31.2px]">
                 AI-Powered Intelligence
               </h3>
-              <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-base tracking-[0] leading-6">
+              <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-sm sm:text-base tracking-[0] leading-6">
                 Banking assistant powered by GPT-4 handles transactions
                 through natural language, detects fraud in real-time, and
                 provides predictive analytics.
@@ -145,9 +153,8 @@ const FeatureCardAnimated = () => {
   }, []);
 
   return (
-    <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[300px] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
-      <div className="absolute inset-0 w-full h-[453px] left-[1px] top-[1px] bg-black rounded-[30px] z-0" />
-      <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10">
+    <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
+      <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
         <CardContent className="relative w-full h-full p-0 rounded-[30px]">
           <div className="h-[453px] flex flex-col gap-[0.2px] rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-full">
             <div ref={containerRef} className="h-[254px] relative mt-[-0.2px] rounded-[30px] overflow-hidden flex flex-col items-center justify-center">
@@ -176,10 +183,10 @@ const FeatureCardAnimated = () => {
             <div className="flex mr-[0.3px] flex-1 max-h-[185px] flex-col w-full items-start gap-6 pt-0 pb-6 px-6">
               <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
               <TextFade direction="up" className="flex flex-col items-start self-stretch w-full gap-2">
-                <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-2xl tracking-[0] leading-[31.2px]">
+                <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-xl sm:text-2xl tracking-[0] leading-[31.2px]">
                   Cashback Rewards
                 </h3>
-                <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-base tracking-[0] leading-6">
+                <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-sm sm:text-base tracking-[0] leading-6">
                   Earn cashback on every purchase. The more you spend, the more you earn, with rewards that grow with you.
                 </p>
               </TextFade>

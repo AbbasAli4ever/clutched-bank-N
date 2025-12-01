@@ -12,9 +12,9 @@ export const ServicesSection = (): JSX.Element => {
     <section className="flex flex-col items-center justify-center w-full" data-aos="fade-up" data-aos-duration="1000">
       <StatsCardsSection />
      <FeaturesSection />
-        <CryptoSection />
-      <ClutchedAnimSection />
-      <UseCasesSection />
+         <CryptoSection />
+     <ClutchedAnimSection />
+       <UseCasesSection />
       <TestimonialsSliderSection />
       <PricingSection /> 
     </section>

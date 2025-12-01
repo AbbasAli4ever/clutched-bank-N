@@ -138,11 +138,11 @@ export const GridSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <div className="card-moving-border w-full h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="200">
+          <div className="card-moving-border w-full h-[240px] lg:h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="200">
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
-              <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-3 w-[172px]">
-                <div className="text-[#fff8c8] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-[100px] text-center tracking-[-1.20px] leading-[100px] whitespace-nowrap">
+              <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
+                <div className="text-[#fff8c8] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
                   <NumberFlow
                   prefix="Upto "
                     value={isVisible ? 5 : 0}
@@ -150,7 +150,7 @@ export const GridSection = (): JSX.Element => {
                     suffix="%"
                   />
                 </div>
-                <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
+                <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-xs lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
                   Cashback On All Spending
                 </div>
               </TextFade>
@@ -167,11 +167,11 @@ export const GridSection = (): JSX.Element => {
 </div>
 
         <div className="flex flex-col w-full lg:w-[409.33px] h-auto lg:h-[632px] items-start gap-6 md:gap-8">
-              <div className="card-moving-border w-full h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="100">
+              <div className="card-moving-border w-full h-[240px] lg:h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="100">
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
-              <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-3 w-[172px]">
-                <div className="text-[#fff8c8] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-[100px] text-center tracking-[-1.20px] leading-[100px] whitespace-nowrap">
+              <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
+                <div className="text-[#fff8c8] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
                   <NumberFlow
 
                     value={isVisible ? 3 : 0}
@@ -179,7 +179,7 @@ export const GridSection = (): JSX.Element => {
                     suffix="k+"
                   />
                 </div>
-                <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
+                <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-xs lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
                   Cashback On All Spending
                 </div>
               </TextFade>

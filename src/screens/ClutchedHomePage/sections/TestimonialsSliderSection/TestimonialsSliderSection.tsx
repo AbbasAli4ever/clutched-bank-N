@@ -30,19 +30,19 @@ const testimonials = [
 
 export const TestimonialsSliderSection = (): JSX.Element => {
   return (
-    <div className="relative w-full h-[962px] bg-[#040406] overflow-hidden">
-      <div className="flex flex-col w-[1280px] h-[642px] gap-12 items-center mx-auto">
-        <TextFade direction="up" className="flex flex-col w-[807px] items-center gap-6 relative">
-          <h2 className="w-[595px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-[46px] text-center tracking-[0.46px] leading-[51.4px]">
+    <div className="relative w-full min-h-[962px] h-auto bg-[#040406] overflow-hidden xl:overflow-visible py-8 md:py-12 lg:py-16 xl:h-[962px]">
+      <div className="flex flex-col w-full max-w-[1280px] h-auto xl:h-[642px] gap-8 md:gap-10 lg:gap-12 items-center mx-auto px-4 md:px-6 lg:px-8">
+        <TextFade direction="up" className="flex flex-col w-full max-w-[807px] items-center gap-4 md:gap-5 lg:gap-6 relative">
+          <h2 className="w-full max-w-[595px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-[28px] sm:text-[32px] md:text-[38px] lg:text-[42px] xl:text-[46px] text-center tracking-[0.46px] leading-tight md:leading-[51.4px] px-4">
             Real words real impact
           </h2>
-          <div className="w-[618px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
-          <p className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-xl text-center tracking-[0] leading-7">
+          <div className="w-full max-w-[618px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+          <p className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base sm:text-lg md:text-xl text-center tracking-[0] leading-6 md:leading-7 px-4">
             See what businesses are achieving with Clutched Bank.
           </p>
         </TextFade>
 
-        <div className="flex items-center justify-center gap-8" data-aos="fade-up" data-aos-duration="1200">
+        <div className="flex items-center justify-center w-full gap-8" data-aos="fade-up" data-aos-duration="1200">
 
             <Slider cards={testimonials} />
 

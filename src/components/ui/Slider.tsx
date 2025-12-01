@@ -277,10 +277,10 @@ const Slider: React.FC<SliderProps> = ({ cards }) => {
   }, [activeIndex, isAutoPlaying, cards.length, autoPlayInterval]);
 
   return (
-    <section className="w-[100vw] h-[660px] flex items-center justify-center relative">
+    <section className="w-[100vw] h-[500px] sm:h-[550px] md:h-[600px] lg:h-[640px] xl:h-[660px] flex items-center justify-center relative">
       <div
         ref={containerRef}
-        className="relative w-full h-full overflow-hidden select-none"
+        className="relative w-full h-full overflow-hidden select-none xl:overflow-visible"
         style={{ touchAction: "pan-y" }} // prevent vertical scroll capture
       >
         {cards.map((c, i) => (
@@ -309,14 +309,14 @@ const Slider: React.FC<SliderProps> = ({ cards }) => {
         ))}
 
         {/* Left shadow overlay */}
-        <div className="absolute left-0 top-0 h-full w-[300px] bg-gradient-to-r from-[#040406] via-[#040406]/80 to-transparent pointer-events-none z-30" />
+        <div className="absolute left-0 top-0 h-full w-[100px] sm:w-[150px] md:w-[200px] lg:w-[250px] xl:w-[300px] bg-gradient-to-r from-[#040406] via-[#040406]/80 to-transparent pointer-events-none z-30" />
 
         {/* Right shadow overlay */}
-        <div className="absolute right-0 top-0 h-full w-[300px] bg-gradient-to-l from-[#040406] via-[#040406]/80 to-transparent pointer-events-none z-30" />
+        <div className="absolute right-0 top-0 h-full w-[100px] sm:w-[150px] md:w-[200px] lg:w-[250px] xl:w-[300px] bg-gradient-to-l from-[#040406] via-[#040406]/80 to-transparent pointer-events-none z-30" />
       </div>
 
       {/* dot navigation */}
-      <div className="absolute bottom-0 xl:-bottom-9 z-50 w-full h-[120px] xl:h-[140px] pt-7 justify-center flex gap-2 items-center">
+      <div className="absolute bottom-2 sm:bottom-4 md:bottom-6 lg:bottom-8 xl:-bottom-9 z-50 w-full h-[80px] sm:h-[100px] md:h-[110px] lg:h-[120px] xl:h-[140px] pt-4 sm:pt-5 md:pt-6 lg:pt-7 justify-center flex gap-1.5 sm:gap-2 items-center">
         {cards.map((_, i) => (
           <button
             key={i}
@@ -326,8 +326,8 @@ const Slider: React.FC<SliderProps> = ({ cards }) => {
             }}
             className={`relative transition-all duration-300 rounded-full cursor-pointer overflow-hidden ${
               i === activeIndex
-                ? "w-12 h-3 bg-gray-600"
-                : "w-3 h-3 bg-gray-500 hover:bg-gray-400"
+                ? "w-8 sm:w-10 md:w-11 lg:w-12 h-2.5 sm:h-3 bg-gray-600"
+                : "w-2.5 sm:w-3 h-2.5 sm:h-3 bg-gray-500 hover:bg-gray-400"
             }`}
             aria-label={`Go to card ${i + 1}`}
             aria-current={i === activeIndex ? "true" : "false"}

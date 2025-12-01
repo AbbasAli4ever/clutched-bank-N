@@ -11,12 +11,12 @@ export const StatsSection = (): JSX.Element => {
   return (
     <section className="relative flex flex-col items-start w-full">
       <BankingSection />
-       <GridSection />
+        <GridSection />
       <MagicSection />
       <PaySection />
       <KYCSection />
       <InsuranceSection />
-      <TableSection />
+      {/*<TableSection /> */}
     </section>
   );
 };

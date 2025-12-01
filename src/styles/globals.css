@@ -365,11 +365,18 @@
 
   /* Default size – overridden by width classes */
   height: 500px;
-  width: 300px;
+  width: 150px;
 
   opacity: 1;
 
   animation: movingBorderRotate 5s linear infinite;
+}
+
+/* Responsive width for larger screens */
+@media (min-width: 640px) {
+  .card-moving-border::before {
+    width: 300px;
+  }
 }
 
 /* ---- Speed Utilities ---- */

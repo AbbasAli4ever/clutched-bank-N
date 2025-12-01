@@ -13,6 +13,7 @@ export const CryptoSection = (): JSX.Element => {
   const [editingField, setEditingField] = useState<"btc" | "usd" | null>(null);
   const glowRef = useRef(null);
   const [currentValueIndex, setCurrentValueIndex] = useState(0);
+  const [aosAnimation, setAosAnimation] = useState("fade-left");
 
   // Mock BTC to USD conversion rate
   const BTC_TO_USD_RATE = 104095;
@@ -60,6 +61,21 @@ export const CryptoSection = (): JSX.Element => {
     return num;
   };
 
+  // Set responsive AOS animation
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth < 1024) {
+        setAosAnimation("fade-up");
+      } else {
+        setAosAnimation("fade-left");
+      }
+    };
+
+    handleResize();
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   // Animate through dummy values when not editing
   useEffect(() => {
     if (editingField) return; // Don't animate when user is editing
@@ -92,9 +108,9 @@ export const CryptoSection = (): JSX.Element => {
 
   return (
     <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-12 px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-20 md:py-32 xl:py-[200px]">
-      <div className="w-full lg:w-[616px] flex flex-col items-start gap-6 md:gap-8" data-aos="fade-right" data-aos-duration="700">
+      <div className="w-full xl:w-[616px] flex flex-col items-start gap-6 md:gap-8" data-aos="fade-right" data-aos-duration="700">
         <TextFade direction="up" className="flex flex-col items-start w-full gap-3">
-          <h2 className="w-full max-w-[433px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-3xl md:text-4xl xl:text-[46px] tracking-[0.46px] leading-tight md:leading-[51.4px]">
+          <h2 className="w-full max-w-[433px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-2xl md:text-4xl xl:text-[46px] tracking-[0.46px] leading-tight md:leading-[51.4px]">
             Crypto
             <br />
             Infrastructure Built In
@@ -107,7 +123,7 @@ export const CryptoSection = (): JSX.Element => {
         </TextFade>
 
         <TextFade direction="up">
-          <div className="flex flex-col sm:flex-row items-start gap-4 sm:gap-5 w-full sm:w-auto">
+          <div className="flex flex-col items-start w-full gap-4 sm:flex-row sm:gap-5 sm:w-auto">
             <SolidButton className="w-full sm:w-auto">Open Account</SolidButton>
             <OutlinedButton className="w-full sm:w-auto">
               Contact Sales
@@ -115,7 +131,7 @@ export const CryptoSection = (): JSX.Element => {
           </div>
         </TextFade>
       </div>
-      <div className="relative w-full lg:w-auto" data-aos="fade-left" data-aos-duration="700" data-aos-easing="ease-out-cubic">
+      <div className="relative w-full lg:w-auto" data-aos={aosAnimation} data-aos-duration="700" data-aos-easing="ease-out-cubic">
       <div
           ref={glowRef}
           className="absolute inset-0 bg-[#7a653d] rounded-full blur-[150px] opacity-50"
@@ -123,7 +139,7 @@ export const CryptoSection = (): JSX.Element => {
       <div className="card-moving-border rounded-[30px] speed-normal p-[2px] relative">
 
         <Card
-          className="flex flex-col w-full lg:w-[616px] items-end gap-6 p-6 md:p-8 xl:p-12 rounded-[30px] relative z-10"
+          className="flex flex-col w-full lg:w-[500px] xl:w-[616px] max-w-[616px] items-end gap-6 p-6 md:p-8 xl:p-12 rounded-[30px] relative z-10"
           style={{
             background: `linear-gradient(to bottom, rgba(4, 4, 6, 1) 0%, rgb(31, 26, 15,1) 50%, rgba(4, 4, 6, 1) 100%)`,
           }}
@@ -132,12 +148,12 @@ export const CryptoSection = (): JSX.Element => {
 
           <CardContent className="flex flex-col items-center w-full gap-4 p-0">
             <div className="relative flex h-[159px] items-start justify-between p-6 w-full bg-[#140f05] rounded-[20px]">
-              <div className="flex flex-col items-start w-48 gap-6">
+              <div className="flex flex-col items-start flex-1 gap-6">
                 <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-xs tracking-[1.00px] leading-[15.6px]">
                   Swap
                 </div>
                 <div className="relative flex flex-col items-start w-full gap-3">
-                  <div className="flex items-center [font-family:'SF_Pro-Bold',Helvetica] font-normal text-5xl tracking-[-0.96px] leading-[52px]">
+                  <div className="flex items-center [font-family:'SF_Pro-Bold',Helvetica] font-normal text-3xl sm:text-4xl md:text-5xl tracking-[-0.96px] leading-[52px]">
                     {editingField === "btc" ? (
                       <input
                         type="number"
@@ -145,7 +161,7 @@ export const CryptoSection = (): JSX.Element => {
                         onChange={(e) => handleBtcChange(e.target.value)}
                         onFocus={() => setEditingField("btc")}
                         onBlur={() => setEditingField(null)}
-                        className="w-[300px] p-0 font-bold text-[#f9eadb] bg-transparent border-none outline-none appearance-none tracking-[-0.46px] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none caret-white"
+                        className="w-full max-w-[300px] p-0 font-bold text-[#f9eadb] bg-transparent border-none outline-none appearance-none tracking-[-0.46px] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none caret-white"
                         step="0.0001"
                         autoFocus
                       />
@@ -157,7 +173,7 @@ export const CryptoSection = (): JSX.Element => {
                           minimumFractionDigits: 4,
                           maximumFractionDigits: 4
                         }}
-                        className="w-[300px] font-bold text-[#f9eadb] tracking-[-0.46px] cursor-pointer"
+                        className="w-full max-w-[300px] font-bold text-[#f9eadb] tracking-[-0.46px] cursor-pointer"
                         onClick={() => setEditingField("btc")}
                       />
                     )}
@@ -191,12 +207,12 @@ export const CryptoSection = (): JSX.Element => {
             </div>
 
             <div className="relative flex h-[159px] items-start justify-between p-6 w-full bg-[#140f05] rounded-[20px]">
-              <div className="flex flex-col items-start w-48 gap-6">
+              <div className="flex flex-col items-start flex-1 gap-6">
                 <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-xs tracking-[1.00px] leading-[15.6px]">
                   Get
                 </div>
                 <div className="relative flex flex-col items-start w-full gap-3 ">
-                  <div className="flex items-center [font-family:'SF_Pro-Bold',Helvetica] font-normal text-5xl tracking-[-0.96px] leading-[52px]">
+                  <div className="flex items-center [font-family:'SF_Pro-Bold',Helvetica] font-normal text-3xl sm:text-4xl md:text-5xl tracking-[-0.96px] leading-[52px]">
                     {editingField === "usd" ? (
                       <input
                         type="number"
@@ -204,7 +220,7 @@ export const CryptoSection = (): JSX.Element => {
                         onChange={(e) => handleUsdChange(e.target.value)}
                         onFocus={() => setEditingField("usd")}
                         onBlur={() => setEditingField(null)}
-                        className="w-[300px] p-0 font-bold text-[#f9eadb] bg-transparent border-none outline-none appearance-none tracking-[-0.46px] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none caret-white"
+                        className="w-full max-w-[300px] p-0 font-bold text-[#f9eadb] bg-transparent border-none outline-none appearance-none tracking-[-0.46px] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none caret-white"
                         step="0.01"
                         autoFocus
                       />
@@ -216,7 +232,7 @@ export const CryptoSection = (): JSX.Element => {
                           minimumFractionDigits: 2,
                           maximumFractionDigits: 2
                         }}
-                        className="w-[300px] font-bold text-[#f9eadb] tracking-[-0.46px] cursor-pointer"
+                        className="w-full max-w-[300px] font-bold text-[#f9eadb] tracking-[-0.46px] cursor-pointer"
                         onClick={() => setEditingField("usd")}
                       />
                     )}
@@ -253,9 +269,9 @@ export const CryptoSection = (): JSX.Element => {
                   </div>
             </div>
 
-            <div className="flex items-center justify-center p-[14.36px] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#f9eadb] rounded-[79px] border-[13px] border-solid border-[#281e0a]">
+            <div className="flex items-center justify-center p-[5px] sm:p-[14.36px] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#f9eadb] rounded-[79px] border-[5px] sm:border-[13px] border-solid border-[#281e0a]">
               <img
-                className="w-[34.47px] h-[34.47px]"
+                className="w-[15px] sm:w-[34.47px] h-[15px] sm:h-[34.47px]"
                 alt="Convert"
                 src="/convert.svg"
               />

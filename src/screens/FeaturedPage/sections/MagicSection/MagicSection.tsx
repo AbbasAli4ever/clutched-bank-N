@@ -1,15 +1,20 @@
 "use client"
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import gsap from "gsap";
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import { TextFade } from "@/components/animation/TextFade";
+import Lottie from "lottie-react";
+import AIPower from "../../../../../public/Animations/AIPower.json"
 
 
 export const MagicSection = (): JSX.Element => {
   const cardsRef = useRef<HTMLDivElement>(null);
+  const [isMobile, setIsMobile] = useState<boolean>(() =>
+    typeof window !== "undefined" ? window.innerWidth < 768 : false
+  );
 
   const transactionCards = [
     {
@@ -100,7 +105,7 @@ export const MagicSection = (): JSX.Element => {
             {transactionCards.map((transaction, index) => (
               <Card
                 key={index}
-                className="transaction-card absolute justify-center w-[80%] bg-[#c9a866] rounded-[16px] flex flex-col items-center gap-1.5 px-4 py-6"
+                className="transaction-card absolute justify-center w-[90%] sm:w-[80%] bg-[#c9a866] rounded-[16px] flex flex-col items-center gap-1.5 px-4 py-6"
               >
                 <CardContent className="flex flex-col w-full gap-4 p-0">
                   <div className="inline-flex items-center justify-center gap-[8px]">
@@ -140,15 +145,19 @@ export const MagicSection = (): JSX.Element => {
       title: "AI-Powered Intelligence",
       description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
       content: (
-        <div className="h-[254px] relative mt-[-0.2px] rounded-[30px] overflow-hidden">
+        <div className="flex items-center justify-center h-[254px] relative mt-[-0.2px] rounded-[30px] overflow-hidden">
           <img
-            className="absolute top-px left-0 w-[404px] h-[188px] rounded-l-[30px]"
+            className="absolute top-px left-1/2 -translate-x-1/2 w-full max-w-[404px] h-[188px] rounded-[30px] object-cover"
             alt="Mask group"
             src="/mask-group.png"
           />
-          <div className="absolute top-[calc(50.00%_-_49px)] left-[calc(50.00%_-_48px)] w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
-          <div className="absolute top-[39px] left-[21px] w-[364px] h-44 bg-[url(/mask-group-1.png)] bg-[100%_100%]" />
-        </div>
+          <div className="absolute top-[calc(50.00%_-_49px)] left-1/2 -translate-x-1/2 w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
+<Lottie
+        animationData={AIPower}
+        loop={true}
+        autoplay={true}
+        className="w-full"
+      />        </div>
       )
     },
     {
@@ -157,7 +166,7 @@ export const MagicSection = (): JSX.Element => {
       description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
       content: (
         <div className="h-[254px] flex items-center justify-center relative mt-[-0.2px] rounded-[30px] overflow-hidden">
-          <Card className="inline-flex flex-col items-start mt-4 gap-7 p-4 bg-gradient-to-b from-[#827f7a] to-[#10100e] rounded-xl shadow-[0px_4px_55px_#00000040] scale-[1.1]">
+          <Card className="inline-flex flex-col items-start mt-4 gap-7 p-4 bg-gradient-to-b from-[#827f7a] to-[#10100e] rounded-xl shadow-[0px_4px_55px_#00000040] scale-90 md:scale-[1.1] origin-top">
             <CardContent className="flex flex-col w-full p-0 gap-7">
               <div className="flex flex-col w-[118px] items-start gap-[6px]">
                 <div className="relative text-white w-fit mt-[-1.00px] mr-[-1.00px] opacity-70 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-app-background text-[13px] tracking-[0] leading-[normal] whitespace-nowrap">
@@ -210,23 +219,67 @@ export const MagicSection = (): JSX.Element => {
         </div>
       )
     },
-    {
-      id: 4,
-      title: "AI-Powered Intelligence",
-      description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
-      content: (
-        <div className="h-[254px] relative mt-[-0.2px] rounded-[30px] overflow-hidden">
+  {
+    id: 4,
+    title: "AI-Powered Intelligence",
+    description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
+            content: (
+        <div className="flex items-center justify-center h-[254px] relative mt-[-0.2px] rounded-[30px] overflow-hidden">
           <img
-            className="absolute top-px left-0 w-[404px] h-[188px] rounded-l-[30px]"
+            className="absolute top-px left-1/2 -translate-x-1/2 w-full max-w-[404px] h-[188px] rounded-[30px] object-cover"
             alt="Mask group"
             src="/mask-group.png"
           />
-          <div className="absolute top-[calc(50.00%_-_49px)] left-[calc(50.00%_-_48px)] w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
-          <div className="absolute top-[39px] left-[21px] w-[364px] h-44 bg-[url(/mask-group-1.png)] bg-[100%_100%]" />
-        </div>
+          <div className="absolute top-[calc(50.00%_-_49px)] left-1/2 -translate-x-1/2 w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
+<Lottie
+        animationData={AIPower}
+        loop={true}
+        autoplay={true}
+        className="w-full"
+      />        </div>
       )
     }
   ];
+
+  const FeatureCardItem = ({ card }: { card: (typeof featureCards)[number] }) => (
+    <div className="card-moving-border mx-auto rounded-[30px] speed-normal p-[1px] relative overflow-hidden w-full max-w-[407px]">
+      <Card className="w-full max-w-[405.33px] min-h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
+        <CardContent className="relative w-full h-full p-0 rounded-[30px]">
+          <div className="top-2.5 left-2.5 w-[85px] h-[70px] opacity-50 absolute flex rounded-[30px] overflow-hidden">
+            <div className="mt-[-169.0px] w-[122.88px] h-[655.23px] ml-[162.1px] bg-[#e8f4ff] rotate-[-61.76deg] blur-[58.55px]" />
+          </div>
+          <div className="min-h-[453px] flex flex-col gap-[0.2px] rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-full">
+            {card.content}
+            <div className="flex mr-[0.3px] flex-1 md:max-h-[185px] flex-col w-full max-w-[405px] items-start gap-6 pt-0 pb-6 px-4 sm:px-6">
+              <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+              <TextFade direction="up" className="flex flex-col items-start self-stretch w-full gap-2">
+                <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-xl md:text-2xl tracking-[0] leading-[28px] md:leading-[31.2px] break-words">
+                  {card.title}
+                </h3>
+                <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-sm md:text-base tracking-[0] leading-[22px] md:leading-6 break-words">
+                  {card.description}
+                </p>
+              </TextFade>
+            </div>
+          </div>
+        </CardContent>
+      </Card>
+    </div>
+  );
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (typeof window === "undefined") return;
+
+      setIsMobile(window.innerWidth < 768);
+    };
+
+    handleResize();
+    window.addEventListener("resize", handleResize);
+
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   useEffect(() => {
     if (!cardsRef.current) return;
 
@@ -311,7 +364,7 @@ export const MagicSection = (): JSX.Element => {
   }, []);
 
   return (
-    <div className="flex flex-col items-center w-full gap-12 px-20 py-40 overflow-hidden">
+    <div className="flex flex-col items-center w-full gap-12 px-6 py-20 overflow-hidden md:px-10 lg:px-20 lg:py-40">
       <div className="flex flex-col items-center gap-6 w-full max-w-[1280px] mx-auto">
          <TextFade direction="up" className="relative flex flex-col gap-3 w-full self-stretch [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-[46px] text-center tracking-[0.92px] leading-[51.4px]">
             <span>Banking Should Feel Like Magic.</span>
@@ -319,7 +372,7 @@ export const MagicSection = (): JSX.Element => {
             <span>Now It Does</span>
           </TextFade>
         <img
-          className="relative w-[618px] h-0.5"
+          className="relative w-full max-w-[618px] h-0.5"
           alt="Line stroke"
           src="/FeatureSection/line-9--stroke-.svg"
         />
@@ -331,42 +384,33 @@ export const MagicSection = (): JSX.Element => {
         </TextFade>
       </div>
 
-      <Swiper
-        modules={[Autoplay]}
-        slidesPerView={3}
-        spaceBetween={32}
-        autoplay={{ delay: 4000, disableOnInteraction: false }}
-        loop={true}
-        className="w-full max-w-[1400px]"
-      >
-        {featureCards.map((card) => (
-          <SwiperSlide key={card.id}>
-            <div className="card-moving-border mx-auto rounded-[30px] speed-normal p-[1px] relative overflow-hidden w-[407px]">
-              <Card className="w-[405.33px] h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
-                <CardContent className="relative w-full h-full p-0 rounded-[30px]">
-                  <div className="top-2.5 left-2.5 w-[85px] h-[70px] opacity-50 absolute flex rounded-[30px] overflow-hidden">
-                    <div className="mt-[-169.0px] w-[122.88px] h-[655.23px] ml-[162.1px] bg-[#e8f4ff] rotate-[-61.76deg] blur-[58.55px]" />
-                  </div>
-                  <div className="h-[453px] flex flex-col gap-[0.2px] rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-[405px]">
-                    {card.content}
-                    <div className="flex mr-[0.3px] flex-1 max-h-[185px] flex-col w-[405px] items-start gap-6 pt-0 pb-6 px-6">
-                      <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
-                      <TextFade direction="up" className="flex flex-col items-start self-stretch w-full gap-2">
-                        <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-2xl tracking-[0] leading-[31.2px]">
-                          {card.title}
-                        </h3>
-                        <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-base tracking-[0] leading-6">
-                          {card.description}
-                        </p>
-                      </TextFade>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      {isMobile ? (
+        <div className="flex flex-col items-center w-full gap-6">
+          {featureCards.map((card) => (
+            <FeatureCardItem key={card.id} card={card} />
+          ))}
+        </div>
+      ) : (
+        <Swiper
+          modules={[Autoplay]}
+          slidesPerView={1}
+          spaceBetween={32}
+          autoplay={{ delay: 4000, disableOnInteraction: false }}
+          loop={true}
+          className="w-full max-w-[1400px]"
+          breakpoints={{
+            1280: { slidesPerView: 3 },
+            1024: { slidesPerView: 2 },
+            768: { slidesPerView: 1 },
+          }}
+        >
+          {featureCards.map((card) => (
+            <SwiperSlide key={card.id}>
+              <FeatureCardItem card={card} />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      )}
     </div>
   );
 };
