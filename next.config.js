@@ -8,7 +8,7 @@ const nextConfig = {
     // Disable filesystem caching to avoid serialization warnings
     config.cache = false;
     return config;
-  },
+  }, 
 };
 
 module.exports = nextConfig;
