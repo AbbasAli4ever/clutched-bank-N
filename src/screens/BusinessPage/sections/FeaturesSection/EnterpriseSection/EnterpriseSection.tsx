@@ -11,6 +11,7 @@ export const EnterpriseSection = (): JSX.Element => {
   const avatarRefsPerCard = useRef<(HTMLDivElement | null)[][]>([]);
   const plusFiveRefs = useRef<(HTMLDivElement | null)[]>([]);
   const sectionRef = useRef<HTMLDivElement>(null);
+  const logoRefsCircle = useRef<(HTMLImageElement | null)[]>([]);
   const enterpriseIcons = [
     { src: "/BusinessSection/database.png", alt: "Cloud upload" },
     { src: "/BusinessSection/balloonheart.png", alt: "Database" },
@@ -58,8 +59,11 @@ export const EnterpriseSection = (): JSX.Element => {
   const animateAvatarsForCard = (cardIndex: number) => {
     const avatarsForCard = avatarRefsPerCard.current[cardIndex] || [];
     const plusRef = plusFiveRefs.current[cardIndex];
-    const avatarWidth = 43;
-    const overlap = 15;
+    // Responsive avatar width - smaller on mobile
+    const isMobile = window.innerWidth < 640;
+    const isTablet = window.innerWidth >= 640 && window.innerWidth < 1280;
+    const avatarWidth = isMobile ? 32 : isTablet ? 36 : 38;
+    const overlap = isMobile ? 12 : isTablet ? 13 : 15;
 
     avatarsForCard.forEach((avatar, idx) => {
       if (!avatar) return;
@@ -204,30 +208,100 @@ export const EnterpriseSection = (): JSX.Element => {
     animateAvatarsForCard(0);
   }, []);
 
+  useEffect(() => {
+    // Circular logo animation in lower half (3 to 9 o'clock)
+    if (logoRefsCircle.current.length === 0) return;
+
+    // Three different radius sizes for three pairs
+    const radiusSizes = [40, 90, 140]; // Small, medium, large
+    const centerY = -40; // Shift up so the arc is in the lower visual area
+
+    logoRefsCircle.current.forEach((logo, index) => {
+      if (!logo) return;
+
+      // Determine which pair this logo belongs to (0-1 = pair 1, 2-3 = pair 2, 4-5 = pair 3)
+      const pairIndex = Math.floor(index / 2);
+      const radius = radiusSizes[pairIndex % 3]; // Assign radius based on pair
+
+      // Determine rotation direction: first of pair clockwise, second counter-clockwise
+      const isClockwise = index % 2 === 0;
+
+      // Start angles for each pair - spread them around the lower half
+      const pairStartAngles = [240, 260, 280]; // Starting positions for each pair
+      const startAngle = pairStartAngles[pairIndex];
+
+      // End angle stays within lower half
+      // Clockwise goes from start to higher angle, counter-clockwise goes from start to lower angle
+      const endAngle = isClockwise ? startAngle + 100 : startAngle - 100;
+
+      // Duration varies slightly for visual interest
+      const duration = 7 + (pairIndex * 0.5);
+
+      // Animate using a timeline to control the angle
+      const tl = gsap.timeline({ repeat: -1, yoyo: true });
+
+      tl.to(
+        {},
+        {
+          duration: duration,
+          ease: "none",
+          onUpdate: function () {
+            const progress = this.progress();
+            // Calculate current angle (stays between 180 and 360 degrees)
+            const currentAngle = isClockwise
+              ? startAngle + progress * (endAngle - startAngle)
+              : startAngle - progress * (startAngle - endAngle);
+
+            // Keep angle in lower half (180° to 360°)
+            const clampedAngle = Math.max(180, Math.min(360, currentAngle));
+
+            // Convert to radians
+            const rad = (clampedAngle * Math.PI) / 180;
+
+            // Calculate position on circle
+            // For lower half: x goes from -radius (180°) to +radius (360°/0°)
+            // y should be positive (down) since sin(180° to 360°) ranges from 0 to -1 to 0
+            const x = radius * Math.cos(rad);
+            const y = centerY + Math.abs(radius * Math.sin(rad)); // Use absolute value to keep in lower half
+
+            // Apply transform
+            gsap.set(logo, { x, y });
+          },
+        }
+      );
+    });
+
+    return () => {
+      logoRefsCircle.current.forEach((logo) => {
+        if (logo) gsap.killTweensOf(logo);
+      });
+    };
+  }, []);
+
   return (
     <div
       ref={sectionRef}
-      className="flex flex-col w-full max-w-[1400px] mx-auto items-start gap-[46px] px-20 py-40 relative rounded-[28px] overflow-hidden"
+      className="flex flex-col w-full max-w-[1400px] mx-auto items-start gap-6 sm:gap-8 md:gap-10 xl:gap-[46px] px-4 sm:px-6 md:px-10 lg:px-16 xl:px-20 py-12 sm:py-16 md:py-24 lg:py-32 xl:py-40 relative rounded-[28px] overflow-hidden"
     >
-      <div className="relative flex flex-col items-center w-full gap-6">
-        <h2 className="flex items-center justify-center w-full max-w-[618px] [text-shadow:4px_4px_20px_#b2862d66] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] text-transparent text-[46px] text-center tracking-[0.92px] relative mt-[-1.00px] font-bold leading-[51.4px]">
+      <div className="relative flex flex-col items-center w-full gap-4 sm:gap-5 xl:gap-6">
+        <h2 className="flex items-center justify-center w-full max-w-[618px] px-4 [text-shadow:4px_4px_20px_#b2862d66] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] text-transparent text-2xl sm:text-3xl md:text-4xl xl:text-[46px] text-center tracking-[0.92px] relative mt-[-1.00px] font-bold leading-tight sm:leading-snug xl:leading-[51.4px]">
           Enterprise Features Without Enterprise Complexity
         </h2>
 
         <img
-          className="relative w-full max-w-[618px] h-0.5"
+          className="relative w-full max-w-[618px] h-0.5 px-4"
           alt="Line stroke"
           src="/line-9--stroke-.svg"
         />
 
-        <p className="relative flex items-center justify-center w-full max-w-[566px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-[length:var(--p1-font-size)] text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
+        <p className="relative flex items-center justify-center w-full max-w-[566px] px-4 font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-sm sm:text-base xl:text-[length:var(--p1-font-size)] text-center tracking-[var(--p1-letter-spacing)] leading-relaxed xl:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
           Power when you need it. Simplicity when you don&#39;t.
         </p>
       </div>
 
-      <div className="relative flex flex-col items-start w-full gap-8">
-        <div className="relative flex flex-col items-start w-full gap-8 md:flex-row md:items-center">
-          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[50%]">
+      <div className="relative flex flex-col items-start w-full gap-6 sm:gap-8">
+        <div className="relative flex flex-col items-center justify-center w-full gap-6 sm:gap-8 md:flex-row md:items-center">
+          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-full sm:w-[90%] md:w-[48%] lg:w-[50%]">
             <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
               <CardContent className="relative w-full h-full p-0 rounded-[30px]">
                 <div className="top-2.5 left-2.5 w-[85px] h-[70px] opacity-50 absolute flex rounded-[30px] overflow-hidden">
@@ -268,7 +342,7 @@ export const EnterpriseSection = (): JSX.Element => {
               </CardContent>
             </Card>
           </div>
-          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[50%]">
+          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-full sm:w-[90%] md:w-[48%] lg:w-[50%]">
             <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
               <CardContent className="relative w-full h-full p-0 rounded-[30px]">
                 <div className="top-2.5 left-2.5 w-[85px] h-[70px] opacity-50 absolute flex rounded-[30px] overflow-hidden">
@@ -276,17 +350,17 @@ export const EnterpriseSection = (): JSX.Element => {
                 </div>
                 <div className="h-[453px] flex flex-col gap-[0.2px] rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-full">
                   <div className="h-[304px] flex flex-col items-center justify-center relative mt-[-0.2px] rounded-[30px] overflow-hidden">
-                    <div className="relative flex gap-4 pt-4">
+                    <div className="relative flex flex-wrap justify-center gap-2 px-2 pt-4 sm:gap-3 xl:gap-4">
                       {enterpriseIcons.map((icon) => (
                         <div
                           key={icon.src}
-                          className="w-14 h-14 p-[1px] rounded-full bg-gradient-to-b from-white/90 to-white/0"
+                          className="w-8 h-8 sm:w-8 sm:h-8 xl:w-14 xl:h-14 p-[1px] rounded-full bg-gradient-to-b from-white/90 to-white/0"
                         >
                           <div className="flex items-center justify-center w-full h-full bg-black rounded-full">
                             <img
                               src={icon.src}
                               alt={icon.alt}
-                              className="object-contain w-8 h-8"
+                              className="object-contain w-5 h-5 sm:w-6 sm:h-6 xl:w-8 xl:h-8"
                               loading="lazy"
                             />
                           </div>
@@ -296,23 +370,23 @@ export const EnterpriseSection = (): JSX.Element => {
                     <img
                       src="/BusinessSection/22.png"
                       alt="Placeholder image"
-                      className="relative z-10 object-contain w-[70%] h-full px-6"
+                      className="relative z-10 object-contain w-[250px] md:w-[85%] lg:w-[70%] px-6"
                       loading="lazy"
                     />
-                    <div className="w-full  flex-col max-w-[260px] rounded-2xl bg-[#4c4c4c] backdrop-blur-md border border-white/10 px-8 py-6 flex items-center justify-center gap-5 shadow-[0_10px_40px_rgba(0,0,0,0.35)]">
-                      <div className="flex gap-3 mx-auto">
+                    <div className="w-full flex-col max-w-[260px] rounded-2xl bg-[#4c4c4c] backdrop-blur-md border border-white/10 px-4 sm:px-6 xl:px-8 py-4 sm:py-5 xl:py-6 flex items-center justify-center gap-3 sm:gap-4 xl:gap-5 shadow-[0_10px_40px_rgba(0,0,0,0.35)]">
+                      <div className="flex gap-2 mx-auto sm:gap-3">
                         <img
                           src="/BusinessSection/Navigation.png"
                           alt="Magic wand"
-                          className="w-6 h-6"
+                          className="w-5 h-5 sm:w-6 sm:h-6"
                           loading="lazy"
                         />
-                        <span className="text-lg font-semibold text-white">
+                        <span className="text-base font-semibold text-white sm:text-lg">
                           API Access
                         </span>
                       </div>
                       <div className="">
-                        <p className="text-zinc-300 text-sm leading-[18px] text-center">
+                        <p className="text-zinc-300 text-xs sm:text-sm leading-[18px] text-center">
                           Access powerful APIs to seamlessly integrate with your
                           favorite platforms.
                         </p>
@@ -340,9 +414,9 @@ export const EnterpriseSection = (): JSX.Element => {
           </div>
         </div>
 
-        <div className="grid w-full grid-cols-1 gap-8 md:grid-cols-3">
+        <div className="grid w-full grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 xl:grid-cols-3 place-items-center">
           {/* 3rd Card */}
-          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
+          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-full sm:w-[90%] md:w-full">
             <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
               <CardContent className="relative w-full h-full p-0 rounded-[30px]">
                 <div className="top-2.5 left-2.5 w-[85px] h-[70px] opacity-50 absolute flex rounded-[30px] overflow-hidden">
@@ -359,10 +433,10 @@ export const EnterpriseSection = (): JSX.Element => {
                     <img
                       src="/BusinessSection/23.png"
                       alt="Placeholder image"
-                      className="relative z-10 object-contain w-[70%] h-full"
+                      className="relative z-10 object-contain w-[250px] md:w-[70%] h-full"
                       loading="lazy"
                     />
-                    <div className="absolute z-20 flex items-center justify-center gap-4 bottom-10">
+                    <div className="absolute z-20 flex flex-wrap items-center justify-center gap-2 px-2 sm:gap-3 lg:gap-4 bottom-10">
                       {[
                         {
                           id: 0,
@@ -394,7 +468,7 @@ export const EnterpriseSection = (): JSX.Element => {
                           key={logo.id}
                           src={logo.src}
                           alt={logo.alt}
-                          className="object-cover w-12 h-12"
+                          className="object-cover w-10 h-10 sm:w-10 sm:h-10 lg:w-12 lg:h-12"
                           loading="lazy"
                         />
                       ))}
@@ -419,7 +493,7 @@ export const EnterpriseSection = (): JSX.Element => {
               </CardContent>
             </Card>
           </div>
-          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
+          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-full sm:w-[90%] md:w-full">
             <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
               <CardContent className="relative w-full h-full p-0 rounded-[30px]">
                 <div className="top-2.5 left-2.5 w-[85px] h-[70px] opacity-50 absolute flex rounded-[30px] overflow-hidden">
@@ -427,6 +501,12 @@ export const EnterpriseSection = (): JSX.Element => {
                 </div>
                 <div className="h-[453px] flex flex-col gap-[0.2px] rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-full">
                   <div className="h-[254px] flex flex-col items-center justify-center relative mt-[-0.2px] rounded-[30px] overflow-hidden">
+                   <img
+                      className="absolute top-px left-0 w-full h-[388px] rounded-l-[30px]"
+                      alt="Mask group"
+                      src="/BusinessSection/map.png"
+                      loading="lazy"
+                    />
                     <div
                       ref={cardsRef}
                       className="relative w-[90%] mt-10 h-full flex items-center justify-center"
@@ -434,24 +514,24 @@ export const EnterpriseSection = (): JSX.Element => {
                       {transactionCards.map((transaction, index) => (
                         <Card
                           key={index}
-                          className="transaction-card absolute justify-center w-[90%] sm:w-[80%] bg-[#4c4c4c] opacity-70 rounded-[16px] flex flex-col items-center gap-1.5 px-4 py-6"
+                          className="transaction-card absolute border justify-center w-[95%] sm:w-[95%] lg:w-[85%] bg-[#4c4c4c] opacity-70 rounded-[16px] flex flex-col items-center gap-1.5 px-3 sm:px-4 py-4 sm:py-6"
                         >
-                          <CardContent className="flex flex-col w-full gap-4 p-0">
-                            <div className="inline-flex items-center w-full justify-center gap-[6px] ml-2">
+                          <CardContent className="flex flex-col w-full gap-3 p-0 sm:gap-4">
+                            <div className="inline-flex items-center w-full justify-center gap-1 sm:gap-[6px] ml-0 sm:ml-2">
                               <img
-                                className="relative w-[48px] h-[48px] rounded-full object-cover"
+                                className="relative w-[36px] h-[36px] sm:w-[44px] sm:h-[44px] xl:w-[48px] xl:h-[48px] rounded-full object-cover"
                                 alt="Profile"
                                 src={transaction.image}
                               />
                               <img
-                                className="relative w-[34px] h-[34px]"
+                                className="relative w-[24px] h-[24px] sm:w-[30px] sm:h-[30px] xl:w-[34px] xl:h-[34px]"
                                 alt="Arrow forward"
                                 src="/FeatureSection/arrow-forward.svg"
                               />
                               <div className="flex items-center justify-center gap-2">
                                 <div
-                                  className="relative h-[43px]"
-                                  style={{ width: "199px" }}
+                                  className="relative h-[38px] sm:h-[43px]"
+                                  style={{ width: "150px" }}
                                 >
                                   {(() => {
                                     avatarRefsPerCard.current[index] =
@@ -471,7 +551,7 @@ export const EnterpriseSection = (): JSX.Element => {
                                               avatarIndex
                                             ] = el;
                                           }}
-                                          className="absolute w-[38px] h-[38px] mt-[-1.50px] mb-[-1.50px] rounded-[200px] border-[1.5px] border-solid border-white"
+                                          className="absolute w-[32px] h-[32px] sm:w-[36px] sm:h-[36px] xl:w-[38px] xl:h-[38px] rounded-[200px] border-[1.5px] border-solid border-white"
                                           style={{
                                             background: `url(${avatar.src}) 50% 50% / cover`,
                                             left: 0,
@@ -485,10 +565,10 @@ export const EnterpriseSection = (): JSX.Element => {
                                     ref={(el) => {
                                       plusFiveRefs.current[index] = el;
                                     }}
-                                    className="absolute w-[38px] h-[38px] mt-[-2.00px] mb-[-2.00px] bg-gray-100 rounded-[200px] border-2 border-solid border-white"
+                                    className="absolute w-[32px] h-[32px] sm:w-[36px] sm:h-[36px] xl:w-[38px] xl:h-[38px] mt-[-2.00px] mb-[-2.00px] bg-gray-100 rounded-[200px] border-2 border-solid border-white"
                                     style={{ left: 0 }}
                                   >
-                                    <div className="absolute top-[calc(50.00%_-_14px)] left-[calc(50.00%_-_22px)] w-10 font-text-md-medium font-[number:var(--text-md-medium-font-weight)] text-gray-600 text-[length:var(--text-md-medium-font-size)] text-center tracking-[var(--text-md-medium-letter-spacing)] leading-[var(--text-md-medium-line-height)] [font-style:var(--text-md-medium-font-style)]">
+                                    <div className="absolute top-[calc(50.00%_-_12px)] sm:top-[calc(50.00%_-_14px)] left-[calc(50.00%_-_18px)] sm:left-[calc(50.00%_-_22px)] w-8 sm:w-10 font-text-md-medium font-[number:var(--text-md-medium-font-weight)] text-gray-600 text-xs sm:text-[length:var(--text-md-medium-font-size)] text-center tracking-[var(--text-md-medium-letter-spacing)] leading-[var(--text-md-medium-line-height)] [font-style:var(--text-md-medium-font-style)]">
                                       +5
                                     </div>
                                   </div>
@@ -496,10 +576,10 @@ export const EnterpriseSection = (): JSX.Element => {
                               </div>
                             </div>
                             <div className="flex flex-col items-center w-full gap-1">
-                              <div className="relative text-white flex items-center justify-center self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-sm text-center tracking-[0] leading-[16px]">
+                              <div className="relative text-white flex items-center justify-center self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-xs sm:text-sm text-center tracking-[0] leading-[16px]">
                                 You sent {transaction.recipient}
                               </div>
-                              <div className="relative text-[20px] text-white flex items-center justify-center self-stretch font-semibold text-center tracking-[var(--card-h2-letter-spacing)] leading-[26px] [font-style:var(--card-h2-font-style)]">
+                              <div className="relative text-lg sm:text-[20px] text-white flex items-center justify-center self-stretch font-semibold text-center tracking-[var(--card-h2-letter-spacing)] leading-[26px] [font-style:var(--card-h2-font-style)]">
                                 {transaction.amount}
                               </div>
                             </div>
@@ -528,31 +608,77 @@ export const EnterpriseSection = (): JSX.Element => {
               </CardContent>
             </Card>
           </div>
-          <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
+         <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-full sm:w-[90%] md:w-full">
             <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
               <CardContent className="relative w-full h-full p-0 rounded-[30px]">
                 <div className="top-2.5 left-2.5 w-[85px] h-[70px] opacity-50 absolute flex rounded-[30px] overflow-hidden">
                   <div className="mt-[-169.0px] w-[122.88px] h-[655.23px] ml-[162.1px] bg-[#e8f4ff] rotate-[-61.76deg] blur-[58.55px]" />
                 </div>
-                <div className="h-[453px] flex flex-col gap-[0.2px] rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-full">
+                <div className="h-[453px] flex flex-col-reverse gap-[0.2px] rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-full">
+                  <img
+                    className="absolute bottom-px left-0 w-full h-[188px] rounded-l-[30px]"
+                    alt="Mask group"
+                    src="/BusinessSection/DotsMask.png"
+                    loading="lazy"
+                  />
                   <div className="h-[254px] flex items-center justify-center relative mt-[-0.2px] rounded-[30px] overflow-hidden">
                     <img
-                      className="absolute top-px left-0 w-full h-[188px] rounded-l-[30px]"
-                      alt="Mask group"
-                      src="/mask-group.png"
+                      src="/BusinessSection/44.png"
+                      alt="Placeholder image"
+                      className="absolute bottom-6 z-10 object-cover w-[90%] h-auto"
                       loading="lazy"
                     />
-                    <div className="absolute top-[calc(50.00%_-_49px)] left-[calc(50.00%_-_48px)] w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
-                    {/* Animation */}
-                    <Lottie
-                      animationData={AIPower}
-                      loop={true}
-                      autoplay={true}
-                      className="w-full"
-                    />
+                    <div className="absolute inset-0 z-20 flex items-center justify-center">
+                      {[
+                        {
+                          src: "/BusinessSection/p1.png",
+                          alt: "p1",
+                          size: 30,
+                        },
+                        {
+                          src: "/BusinessSection/p2.png",
+                          alt: "p2",
+                          size: 30,
+                        },
+                        {
+                          src: "/BusinessSection/p3.png",
+                          alt: "p3",
+                          size: 40,
+                        },
+                        {
+                          src: "/BusinessSection/p4.png",
+                          alt: "p4",
+                          size: 40,
+                        },
+                        {
+                          src: "/BusinessSection/p5.png",
+                          alt: "p5",
+                          size: 50,
+                        },
+                        {
+                          src: "/BusinessSection/p1.png",
+                          alt: "p6",
+                          size: 50,
+                        },
+                      ].map((logo, index) => (
+                        <img
+                          key={`${logo.alt}-${index}`}
+                          ref={(el) => {
+                            logoRefsCircle.current[index] = el;
+                          }}
+                          src={logo.src}
+                          alt={logo.alt}
+                          className="absolute object-cover rounded-full"
+                          style={{
+                            width: `${logo.size}px`,
+                            height: `${logo.size}px`,
+                          }}
+                          loading="lazy"
+                        />
+                      ))}
+                    </div>
                   </div>
-                  <div className="flex mr-[0.3px] flex-1 max-h-[185px] flex-col w-full items-start gap-6 pt-0 pb-6 px-6">
-                    <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+                  <div className="flex mr-[0.3px] flex-1 max-h-[185px] flex-col w-full items-start gap-6 pt-6 px-6">
                     <TextFade
                       direction="up"
                       className="flex flex-col items-start self-stretch w-full gap-2"

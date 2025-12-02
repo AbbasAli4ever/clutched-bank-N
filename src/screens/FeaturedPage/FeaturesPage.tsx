@@ -10,18 +10,8 @@ import { FooterSection } from "../ClutchedHomePage/sections/FooterSection";
 export const FeaturesPage = (): JSX.Element => {
   return (
     <div className="bg-[#030303] overflow-x-hidden w-full relative">
-      
-       
-
-
-      
-
       <MainContentSection />
-        <StatsSection />
-       <GetStartedSection/>
-       <FooterSection/>
-
-      
+      <StatsSection />
     </div>
   );
 };

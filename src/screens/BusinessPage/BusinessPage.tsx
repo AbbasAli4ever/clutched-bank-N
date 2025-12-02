@@ -6,12 +6,11 @@ import { TestimonialsSection } from "./sections/TestimonialsSection";
 
 export const BusinessPage = (): JSX.Element => {
   return (
-    <div className="bg-[#020202] overflow-hidden w-full min-w-[1440px] relative">
+    <div className="bg-[#020202] w-full relative">
 
       <StatsSection />
       <FeaturesSection />
-      <TestimonialsSection />
-      <SecuritySection />
+      
     </div>
   );
 };

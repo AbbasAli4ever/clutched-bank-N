@@ -3,6 +3,8 @@ import "../src/styles/globals.css";
 import { Navigation } from "@/components/Navigation";
 import AOSInit from "@/components/AOSInit";
 import PerformanceOptimizer from "./performance-optimizer";
+import { StatsSection } from "@/screens/ClutchedHomePage/sections/StatsSection";
+import { FooterSection } from "@/screens/ClutchedHomePage/sections/FooterSection";
 
 export const metadata: Metadata = {
   title: "Clutched Bank - Modern Banking Reimagined",
@@ -29,6 +31,8 @@ export default function RootLayout({
         <div className="relative">
           {children}
         </div>
+        <StatsSection />
+      <FooterSection /> 
       </body>
     </html>
   );

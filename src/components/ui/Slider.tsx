@@ -277,7 +277,7 @@ const Slider: React.FC<SliderProps> = ({ cards }) => {
   }, [activeIndex, isAutoPlaying, cards.length, autoPlayInterval]);
 
   return (
-    <section className="w-[100vw] h-[500px] sm:h-[550px] md:h-[600px] lg:h-[640px] xl:h-[660px] flex items-center justify-center relative">
+    <section className="w-[100vw] h-[500px] sm:h-[550px] md:h-[600px] lg:h-[640px] xl:h-[550px] flex items-center justify-center relative">
       <div
         ref={containerRef}
         className="relative w-full h-full overflow-hidden select-none xl:overflow-visible"
@@ -316,7 +316,7 @@ const Slider: React.FC<SliderProps> = ({ cards }) => {
       </div>
 
       {/* dot navigation */}
-      <div className="absolute bottom-2 sm:bottom-4 md:bottom-6 lg:bottom-8 xl:-bottom-9 z-50 w-full h-[80px] sm:h-[100px] md:h-[110px] lg:h-[120px] xl:h-[140px] pt-4 sm:pt-5 md:pt-6 lg:pt-7 justify-center flex gap-1.5 sm:gap-2 items-center">
+      <div className="absolute bottom-2 sm:bottom-4 md:bottom-6 lg:bottom-8 xl:-bottom-16 z-50 w-full h-[80px] sm:h-[100px] md:h-[110px] lg:h-[120px] xl:h-[140px] pt-4 sm:pt-5 md:pt-6 lg:pt-7 justify-center flex gap-1.5 sm:gap-2 items-center">
         {cards.map((_, i) => (
           <button
             key={i}

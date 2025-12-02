@@ -50,24 +50,24 @@ export const StatsSection = (): JSX.Element => {
           </p>
               
             </TextFade>
-            <div className="flex items-center w-full gap-8 mt-10">
+            <div className="flex flex-col items-center w-full gap-4 mt-10 sm:gap-6 md:flex-row md:gap-6 lg:gap-8 xl:flex-row xl:gap-8">
           {statsData.map((stat, index) => (
             <Card
               key={index}
-              className="flex bg-[#111111] rounded-[30px] border-none w-[400px]"
+              className="flex bg-[#111111] rounded-[20px] sm:rounded-[25px] xl:rounded-[30px] border-none w-full max-w-[350px] sm:max-w-[380px] md:w-[calc(33.333%-16px)] md:max-w-none xl:w-[400px]"
             >
-              <CardContent className="flex flex-col items-start justify-center gap-2 p-8">
+              <CardContent className="flex flex-col items-start justify-center gap-2 p-6 sm:p-7 xl:p-8">
                 <div className="inline-flex items-start">
                   {stat.value === "24/7" ? (
-                    <div className="flex items-center justify-center bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'SF_Pro-Medium',Helvetica] text-transparent text-[100px] text-center tracking-[-5.00px] leading-[100px] relative w-fit mt-[-1.00px] font-normal whitespace-nowrap">
+                    <div className="flex items-center justify-center bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'SF_Pro-Medium',Helvetica] text-transparent text-[60px] sm:text-[80px] xl:text-[100px] text-center tracking-[-3.00px] sm:tracking-[-4.00px] xl:tracking-[-5.00px] leading-[60px] sm:leading-[80px] xl:leading-[100px] relative w-fit mt-[-1.00px] font-normal whitespace-nowrap">
                       <span className="font-medium text-black">24</span>
-                      <span className="[font-family:'SimSun-Regular',Helvetica] text-black text-[102px] tracking-[-5.20px]">
+                      <span className="[font-family:'SimSun-Regular',Helvetica] text-black text-[62px] sm:text-[82px] xl:text-[102px] tracking-[-3.20px] sm:tracking-[-4.20px] xl:tracking-[-5.20px]">
                         /
                       </span>
                       <span className="font-medium text-black">7</span>
                     </div>
                   ) : (
-                    <div className="relative flex items-center justify-center w-fit mt-[-1.00px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-transparent text-[100px] text-center tracking-[-5.00px] leading-[100px] whitespace-nowrap">
+                    <div className="relative flex items-center justify-center w-fit mt-[-1.00px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-transparent text-[60px] sm:text-[80px] xl:text-[100px] text-center tracking-[-3.00px] sm:tracking-[-4.00px] xl:tracking-[-5.00px] leading-[60px] sm:leading-[80px] xl:leading-[100px] whitespace-nowrap">
                       {stat.value}
                     </div>
                   )}

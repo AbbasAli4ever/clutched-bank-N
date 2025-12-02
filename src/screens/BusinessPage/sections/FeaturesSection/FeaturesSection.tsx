@@ -7,10 +7,7 @@ import { SecureSection } from "./SecureSection";
 export const FeaturesSection = (): JSX.Element => {
   return (
     <section className="relative flex flex-col items-center justify-center w-full">
-      <img
-        className="absolute top-[1274px] right-[4641px] w-[526px] h-[793px]"
-        alt="Ellipse"
-      />
+      
       {/* GridSection */}
       <GridSection />
 

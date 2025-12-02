@@ -46,12 +46,12 @@ const useCases = [
 export const UseCasesSection = (): JSX.Element => {
   return (
     <div className="relative w-full bg-[#040406]">
-      <div className="flex flex-col items-center justify-end w-full gap-8 md:gap-12 px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-12 sm:py-20 md:py-32 xl:py-40">
+      <div className="flex flex-col items-center justify-end w-full gap-8 px-4 py-12 md:gap-12 sm:px-6 md:px-12 lg:px-16 xl:px-20 sm:py-20 md:py-32 xl:py-40">
         <TextFade direction="up" className="flex flex-col w-full max-w-[807px] items-center gap-4 md:gap-6">
-          <h2 className="w-full max-w-[595px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-3xl md:text-4xl xl:text-[46px] text-center tracking-[0.46px] leading-tight md:leading-[51.4px]">
+          <h2 className="w-full max-w-[595px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-3xl md:text-4xl xl:text-[46px] text-center tracking-[0.46px] leading-tight md:leading-[51.4px]">
             Built for How You Actually Work
           </h2>
-          <div className="w-full max-w-[618px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+        <div className="w-[90%] sm:w-[80%] md:w-[618px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
           <p className="w-full px-4 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base md:text-lg xl:text-xl text-center tracking-[0] leading-6 md:leading-7">
             Different businesses have different needs. We get that.
             <br />

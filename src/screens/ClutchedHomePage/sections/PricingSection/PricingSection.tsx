@@ -49,7 +49,7 @@ export const PricingSection = (): JSX.Element => {
       </div>
 
       <TextFade direction="up" className="relative z-10 flex flex-col items-center justify-center w-full gap-4 mb-8 xl:absolute sm:gap-6 sm:mb-10 md:mb-12 xl:mb-0 xl:top-16">
-        <h2 className="[text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-[28px] sm:text-[36px] md:text-[42px] xl:text-[46px] text-center tracking-[0.46px] leading-[1.2] px-4">
+        <h2 className="[text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-[28px] sm:text-[36px] md:text-[42px] xl:text-[46px] text-center tracking-[0.46px] leading-[1.2] px-4">
           See the Price Love the Features Built
           <br />
           for Your Business
@@ -62,7 +62,7 @@ export const PricingSection = (): JSX.Element => {
 
       <TextFade direction="up">
         <div
-          className="font-bebas-neue absolute top-32 sm:top-40 md:top-48 xl:top-52 opacity-10 font-bold text-[80px] sm:text-[150px] md:text-[250px] xl:text-[404.9px] tracking-[5px] sm:tracking-[8px] xl:tracking-[10px] leading-[1.2] xl:leading-[364.4px] whitespace-nowrap bg-clip-text text-transparent bg-[linear-gradient(to_bottom,rgba(255,255,255,0.5)_5%,rgba(255,255,255,0)_70%)]"
+          className="font-bebas-neue absolute top-32 sm:top-40 md:top-48 xl:top-52 left-1/2 -translate-x-1/2 opacity-10 font-bold text-[80px] sm:text-[150px] md:text-[250px] xl:text-[404.9px] tracking-[5px] sm:tracking-[8px] xl:tracking-[10px] leading-[1.2] xl:leading-[364.4px] whitespace-nowrap bg-clip-text text-transparent bg-[linear-gradient(to_bottom,rgba(255,255,255,0.5)_5%,rgba(255,255,255,0)_70%)]"
         >
           PRICING PLAN
         </div>

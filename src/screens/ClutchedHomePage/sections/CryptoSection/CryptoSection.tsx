@@ -110,7 +110,7 @@ export const CryptoSection = (): JSX.Element => {
     <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-12 px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-20 md:py-32 xl:py-[200px]">
       <div className="w-full xl:w-[616px] flex flex-col items-start gap-6 md:gap-8" data-aos="fade-right" data-aos-duration="700">
         <TextFade direction="up" className="flex flex-col items-start w-full gap-3">
-          <h2 className="w-full max-w-[433px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-2xl md:text-4xl xl:text-[46px] tracking-[0.46px] leading-tight md:leading-[51.4px]">
+          <h2 className="w-full max-w-[433px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-2xl md:text-4xl xl:text-[46px] tracking-[0.46px] leading-tight md:leading-[51.4px]">
             Crypto
             <br />
             Infrastructure Built In

@@ -16,6 +16,34 @@
     font-weight: 900;
     font-style: normal;
   }
+
+  @font-face {
+    font-family: "Test Domaine Display Condensed";
+    src: url("/fonts/TestDomaineDisplayCondensed-Bold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "Test Domaine Display Condensed";
+    src: url("/fonts/TestDomaineDisplayCondensed-Medium.otf") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "Test Domaine Display Condensed";
+    src: url("/fonts/TestDomaineDisplayCondensed-Semibold.otf") format("opentype");
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "SF Pro";
+    src: url("/fonts/SF-Pro-Medium.OTF") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+  }
 }
 
 @layer utilities {
@@ -25,6 +53,10 @@
 
   .font-domaine-display {
     font-family: "Test Domaine Display Condensed", serif;
+  }
+
+  .font-sf-pro {
+    font-family: "SF Pro", sans-serif;
   }
 }
 
