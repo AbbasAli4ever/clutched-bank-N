@@ -89,7 +89,7 @@ export const KYCSection = (): JSX.Element => {
 
           <div className="absolute top-0 left-0 flex flex-col items-start w-full gap-4 px-6 py-8 md:px-8 md:py-12">
             <TextFade direction="up" className="flex flex-col w-full gap-3">
-              <div className="relative self-stretch mt-[-1.00px] [font-family:'SF_Pro-Semibold',Helvetica] font-normal text-black text-2xl md:text-[32px] text-center tracking-[0] leading-[1.25] md:leading-[41.6px]">
+              <div className="relative self-stretch mt-[-1.00px] [font-family:'SF_Pro-Semibold',Helvetica] font-semibold text-black text-2xl md:text-[32px] text-center tracking-[0] leading-[1.25] md:leading-[41.6px]">
                 {card.title}
               </div>
 
@@ -217,7 +217,7 @@ export const KYCSection = (): JSX.Element => {
         <div className="flex flex-col mx-auto w-full h-full items-start bg-[#f6f5f3] rounded-[30px] overflow-hidden">
           <div className="flex flex-col items-start w-full gap-4 px-8 py-12">
             <TextFade direction="up" className="flex flex-col w-full gap-3">
-              <div className="relative self-stretch mt-[-1.00px] font-card-h1 font-[number:var(--card-h1-font-weight)] text-black text-2xl md:text-[length:var(--card-h1-font-size)] text-center tracking-[var(--card-h1-letter-spacing)] leading-[1.25] md:leading-[var(--card-h1-line-height)] [font-style:var(--card-h1-font-style)]">
+              <div className="relative self-stretch mt-[-1.00px] font-card-h1 font-[number:var(--card-h1-font-weight)] text-black text-2xl md:text-[32px] text-center tracking-[var(--card-h1-letter-spacing)] leading-[1.25] md:leading-[var(--card-h1-line-height)] [font-style:var(--card-h1-font-style)]">
                 {card.title}
               </div>
 
@@ -228,13 +228,13 @@ export const KYCSection = (): JSX.Element => {
 
             <div className="relative flex items-center justify-center w-full h-[240px] md:absolute md:top-[291px] md:left-[calc(50.00%_-_188px)] md:w-[374px] md:h-[289px]">
               <img
-                className="absolute hidden w-12 h-[470px] rounded-xl object-cover top-[-252px] left-[-15px] md:block"
+                className="absolute w-[150px] -rotate-12 h-[200px] rounded-xl object-cover -bottom-16 sm:bottom-16 left-[15px] md:w-[167px] md:h-[251px]"
                 alt="Image"
                 src="/FeatureSection/image-364.png"
               />
 
               <img
-                className="relative w-[150px] h-[200px] rounded-xl object-cover md:absolute md:w-[167px] md:h-[251px] md:top-[-3243px] md:left-[-4215px]"
+                className="absolute w-[150px] h-[200px] rotate-12 rounded-xl object-cover -bottom-16 sm:bottom-16 right-[15px] md:w-[167px] md:h-[251px]"
                 alt="Image"
                 src="/FeatureSection/image-363.png"
               />
@@ -251,18 +251,20 @@ export const KYCSection = (): JSX.Element => {
         <div className="flex flex-col items-center gap-6 w-full max-w-[1280px] mx-auto">
           <TextFade
             direction="up"
-            className="flex flex-col items-start justify-between w-full gap-8 text-center lg:flex-row lg:gap-16 lg:text-left"
+            className="flex flex-col items-center justify-between w-full gap-8 text-center lg:flex-row lg:gap-16 lg:text-left"
           >
-            <div className="mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-transparent text-3xl md:text-[46px] leading-[1.2] md:leading-[51.4px]">
+            <div className="mt-[-1.00px] w-auto lg:w-[480px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-transparent text-3xl md:text-[46px] leading-[1.2] md:leading-[51.4px]">
               <span className="text-white tracking-[0]">
-                Crypto Trading Without
-                the{" "}
+                Crypto Trading Without <br/>
+                <span>
+                the {" "}
                 <span className="text-[#e9c986] tracking-[0]">
-                  Crypto Headaches
+                   Crypto Headaches
+                </span>
                 </span>
               </span>
             </div>
-            <div className="relative flex items-center justify-center flex-1 mt-[-1.00px] font-p1 font-[number:var(--p1-font-weight)] text-[#ffffffb2] text-base md:text-[length:var(--p1-font-size)] tracking-[var(--p1-letter-spacing)] leading-relaxed md:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
+            <div className="relative flex items-center justify-center flex-1 mt-[-1.00px] font-p1 font-[number:var(--p1-font-weight)] text-[#ffffffb2] text-base md:text-xl tracking-[var(--p1-letter-spacing)] leading-relaxed md:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
               Powered by Fireblocks - the same custody technology used by major
               exchanges and banks - your crypto is protected by military-grade
               security while staying accessible in seconds.
@@ -307,7 +309,7 @@ export const KYCSection = (): JSX.Element => {
         </div>
 
         <img
-          className="z-10 absolute top-[calc(50.00%_-_106px)] left-[calc(50.00%_-_50.00%)] w-full "
+          className="z-10 absolute top-[calc(50.00%_-_106px)] left-[calc(50.00%_-_50.00%)] w-full hidden xl:block"
           alt="Vector"
           src="/FeatureSection/vector-2554.svg"
         />

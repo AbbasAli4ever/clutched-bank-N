@@ -9,7 +9,7 @@ export const MainContentSection = (): JSX.Element => {
   return (
     <section className="relative w-full min-h-screen overflow-visible bg-app-background">
       <img
-        className="absolute top-0 left-0 w-full h-full object-cover md:object-fill"
+        className="absolute top-0 left-0 object-cover w-full h-full md:object-fill"
         alt="Hero"
         src="/FeatureSection/hero.png"
       />
@@ -22,7 +22,7 @@ export const MainContentSection = (): JSX.Element => {
         >
           <div className="flex flex-col items-center gap-4 md:gap-5">
             <TextFade direction="up">
-            <h1 className="w-full max-w-[672px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-black text-transparent text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-center tracking-none leading-tight md:leading-[72.8px] pb-2 px-4">
+            <h1 className="w-full max-w-[772px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-black text-transparent text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-center tracking-none leading-tight md:leading-[72.8px] pb-2 px-4">
                 Banking Features Built
                 <br />
                 For Speed

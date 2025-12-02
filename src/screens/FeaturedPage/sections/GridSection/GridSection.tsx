@@ -87,7 +87,7 @@ export const GridSection = (): JSX.Element => {
     };
   }, []);
   return (
-    <div  ref={sectionRef} className="inline-flex items-start w-full gap-6 md:gap-8 px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-20 md:py-32 xl:py-40">
+    <div  ref={sectionRef} className="inline-flex items-start w-full gap-6 px-4 py-20 md:gap-8 sm:px-6 md:px-12 lg:px-16 xl:px-20 md:py-32 xl:py-40">
       <div className="flex flex-col lg:flex-row w-full max-w-[1291.67px] mx-auto items-start gap-6 md:gap-8">
         <div className="flex flex-col w-full lg:w-[409px] h-auto lg:h-[632px] items-start gap-6 md:gap-8">
           <Card className="justify-center border border-[#424549] self-stretch w-full h-[65%] rounded-[20px] flex flex-col items-center gap-6 p-6 [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]" data-aos="fade-right" data-aos-duration="1200">
@@ -105,7 +105,7 @@ export const GridSection = (): JSX.Element => {
                   src="/FeatureSection/arrow-forward.svg"
                 />
 
-                <div className="inline-flex h-[65.42px] items-center justify-center gap-[14.54px] p-[14.54px] bg-[#eeeed7] rounded-[806.88px]">
+                <div className="inline-flex h-[62.42px] items-center justify-center gap-[14.54px] p-[14.54px] bg-[#eeeed7] rounded-[806.88px]">
                   <div className="relative flex items-center justify-center w-fit mt-[-0.78px] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-black text-[23.3px] tracking-[0] leading-[34.9px] whitespace-nowrap">
                     JW
                   </div>
@@ -142,7 +142,7 @@ export const GridSection = (): JSX.Element => {
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
               <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
-                <div className="text-[#fff8c8] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
+                <div className="text-[#fff8c8] font-sf-pro font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
                   <NumberFlow
                   prefix="Upto "
                     value={isVisible ? 5 : 0}
@@ -171,7 +171,7 @@ export const GridSection = (): JSX.Element => {
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
               <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
-                <div className="text-[#fff8c8] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
+                <div className="text-[#fff8c8] font-sf-pro font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
                   <NumberFlow
 
                     value={isVisible ? 3 : 0}

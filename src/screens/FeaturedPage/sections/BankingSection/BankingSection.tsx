@@ -134,7 +134,7 @@ export const BankingSection = (): JSX.Element => {
               SAVE 3-5% ON EVERY INTERNATIONAL PAYMENT
             </div>
 
-            <div className="relative flex items-center justify-center self-stretch [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-3xl sm:text-4xl xl:text-[46px] text-center tracking-[0.92px] leading-tight xl:leading-[51.4px]">
+            <div className="relative flex items-center justify-center self-stretch [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-3xl sm:text-4xl xl:text-[46px] text-center tracking-[0.92px] leading-tight xl:leading-[51.4px]">
               True Global Banking
               <br />
               Not Just Marketing Talk

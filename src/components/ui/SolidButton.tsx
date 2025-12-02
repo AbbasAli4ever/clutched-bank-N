@@ -39,8 +39,8 @@ const SolidButton: FC<SolidButtonProps> = ({ children, onClick, className }) => 
         {/* Gradient background that shrinks away on hover */}
         <div
           className="
-          absolute top-[-113px] left-[-125px]
-          w-[368px] h-[250px] rounded-full
+          absolute top-[-113px] left-0 right-0
+          w-full h-[250px] rounded-full
           bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)]
           pointer-events-none transition-[width] duration-[600ms] ease-in-out origin-left z-[1]
           group-hover:w-0

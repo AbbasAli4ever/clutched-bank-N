@@ -16,7 +16,7 @@ export const StatsSection = (): JSX.Element => {
       <PaySection />
       <KYCSection />
       <InsuranceSection />
-      {/*<TableSection /> */}
+      <TableSection />
     </section>
   );
 };

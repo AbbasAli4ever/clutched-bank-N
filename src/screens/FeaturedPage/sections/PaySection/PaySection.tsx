@@ -58,7 +58,7 @@ export const PaySection = (): JSX.Element => {
     <div className="relative flex flex-col xl:flex-row items-center justify-center w-full max-w-[1400px] mx-auto gap-12 md:gap-16 xl:gap-20 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-16 sm:py-24 xl:py-40">
       <div className="flex flex-col w-full xl:w-[600px] items-start gap-8 md:gap-10">
         <TextFade direction="up" className="flex flex-col items-start w-full gap-6">
-          <div className="mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-transparent text-[32px] leading-9 sm:text-[36px] sm:leading-[42px] md:text-[40px] md:leading-[46px] xl:text-[46px] xl:leading-[51.4px]">
+          <div className="mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-transparent text-[32px] leading-9 sm:text-[36px] sm:leading-[42px] md:text-[40px] md:leading-[46px] xl:text-[46px] xl:leading-[51.4px]">
             <span className="text-white tracking-[0]">
               Cards That
               <span className="text-[#e9c986] tracking-[0]"> Pay You</span>
@@ -69,7 +69,7 @@ export const PaySection = (): JSX.Element => {
             </span>
           </div>
 
-          <div className="relative flex items-center justify-center self-stretch text-left font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-base sm:text-lg md:text-[length:var(--p1-font-size)] tracking-[var(--p1-letter-spacing)] leading-7 md:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
+          <div className="relative flex items-center justify-center self-stretch text-left font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-base sm:text-lg md:text-xl tracking-[var(--p1-letter-spacing)] leading-7 md:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
             Most business cards give you 1% cashback on &#34;select categories&#34; or require you to jump through hoops. We give you 2% on everything. No categories. No limits. No fine print. Create unlimited virtual cards in seconds. Set vendor-specific limits. Get real-time spending alerts. Pause or delete cards instantly if something looks fishy.
           </div>
         </TextFade>
@@ -116,7 +116,7 @@ export const PaySection = (): JSX.Element => {
       </div>
 
       <div className="absolute bottom-6 right-4 sm:bottom-10 sm:right-10 md:bottom-12 md:right-14 lg:right-16 xl:bottom-auto xl:right-auto xl:top-[557px] xl:left-[1138px] transform-gpu scale-75 sm:scale-100 origin-bottom-right w-[72vw] max-w-[230px] sm:max-w-none sm:w-[240px] md:w-[260px]">
-        <Card className="inline-flex flex-col items-start gap-6 p-2.5 sm:p-3 w-full bg-white rounded-xl shadow-[0px_4px_55px_#00000040]" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+        <Card className="inline-flex flex-col items-start gap-6 p-2.5 sm:p-3 w-auto bg-white rounded-xl shadow-[0px_4px_55px_#00000040]" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
           <CardContent className="flex flex-col w-full gap-6 p-0">
             <div className="flex flex-col w-[101px] items-start gap-[5px]">
               <div className="relative w-fit mt-[-1.00px] mr-[-1.00px] opacity-70 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-app-background text-xs tracking-[0] leading-[normal] whitespace-nowrap">
@@ -177,7 +177,7 @@ export const PaySection = (): JSX.Element => {
       </div>
 
       <div className="absolute bottom-40 left-4 sm:bottom-32 sm:left-10 md:bottom-36 md:left-14 lg:left-16 xl:bottom-auto xl:top-[688px] xl:left-[805px] transform-gpu scale-75 sm:scale-100 origin-bottom-left w-[72vw] max-w-[230px] sm:max-w-none sm:w-[240px] md:w-[260px]">
-        <Card className="inline-flex flex-col items-start gap-6 p-2.5 sm:p-3 w-full bg-white rounded-xl overflow-hidden shadow-[0px_4px_55px_#00000040]" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+        <Card className="inline-flex flex-col items-start gap-6 p-2.5 sm:p-3 w-auto bg-white rounded-xl overflow-hidden shadow-[0px_4px_55px_#00000040]" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
           <CardContent className="w-full p-0">
             <div className="relative w-[184px] h-[68px] mr-[-4.00px]">
               <div className="absolute top-14 left-0 w-[180px] [font-family:'SF_Pro-Light',Helvetica] font-light text-app-background text-[10px] tracking-[0] leading-[normal]">

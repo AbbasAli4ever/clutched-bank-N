@@ -28,7 +28,7 @@ export const InsuranceSection = (): JSX.Element => {
     <div className="relative flex flex-col items-start w-full gap-12 px-6 py-16 mx-auto max-w-[1200px] xl:max-w-[1450px] xl:flex-row xl:items-center xl:gap-20 xl:px-20 xl:py-40">
       <div className="flex flex-col w-full xl:w-[617px] items-start gap-6 rounded-[30px]">
         <TextFade direction="up" className="flex flex-col gap-4">
-          <div className="mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-transparent text-3xl leading-[1.2] sm:text-4xl xl:text-[46px] xl:leading-[51.4px]">
+          <div className="mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-transparent text-3xl leading-[1.2] sm:text-4xl xl:text-[46px] xl:leading-[51.4px]">
             <span className="text-white tracking-[0]">
               Protected Like a{" "}
               <span className="text-[#e9c986] tracking-[0]">
@@ -62,7 +62,7 @@ export const InsuranceSection = (): JSX.Element => {
               />
 
               <TextFade direction="up" className="flex flex-col items-center flex-1 gap-4 text-center sm:items-start sm:text-left">
-                <div className="relative self-stretch font-card-h2 font-[number:var(--card-h2-font-weight)] text-white text-xl sm:text-2xl xl:text-[length:var(--card-h2-font-size)] tracking-[var(--card-h2-letter-spacing)] leading-[1.2] sm:leading-[1.3] xl:leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
+                <div className="relative self-stretch font-card-h2 font-[number:var(--card-h2-font-weight)] text-white text-xl sm:text-2xl xl:text-2xl tracking-[var(--card-h2-letter-spacing)] leading-[1.2] sm:leading-[1.3] xl:leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
                   {feature.title}
                 </div>
 

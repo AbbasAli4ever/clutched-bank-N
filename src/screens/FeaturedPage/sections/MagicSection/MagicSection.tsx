@@ -366,8 +366,8 @@ export const MagicSection = (): JSX.Element => {
   return (
     <div className="flex flex-col items-center w-full gap-12 px-6 py-20 overflow-hidden md:px-10 lg:px-20 lg:py-40">
       <div className="flex flex-col items-center gap-6 w-full max-w-[1280px] mx-auto">
-         <TextFade direction="up" className="relative flex flex-col gap-3 w-full self-stretch [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-[46px] text-center tracking-[0.92px] leading-[51.4px]">
-            <span>Banking Should Feel Like Magic.</span>
+         <TextFade direction="up" className="relative flex flex-col gap-3 w-full self-stretch [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-[46px] text-center tracking-[0.92px] leading-[51.4px]">
+            <span>Banking Should Feel Like <span className="text-[#e9c986]">Magic</span>.</span>
            
             <span>Now It Does</span>
           </TextFade>
@@ -377,7 +377,7 @@ export const MagicSection = (): JSX.Element => {
           src="/FeatureSection/line-9--stroke-.svg"
         />
 
-        <TextFade direction="up" className="relative flex items-center justify-center w-full max-w-[566px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-[length:var(--p1-font-size)] text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
+        <TextFade direction="up" className="relative flex items-center justify-center w-full max-w-[566px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-md xl:text-xl text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
           <span>Powered by OpenAI GPT-4, AWS Bedrock, and Amazon SageMaker, Clutched
           Bank&#39;s AI doesn&#39;t just answer questions-it predicts problems
           before they happen.</span>
