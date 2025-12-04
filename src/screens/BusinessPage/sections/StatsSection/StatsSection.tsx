@@ -14,7 +14,7 @@ const statsData = [
     description: "Cost Savings",
   },
   {
-    value: "24/7",
+    value: (<div>24<span className="font-playfair-display">/</span>7</div>),
     unit: "hrs",
     description: "AI Support",
   },
@@ -67,17 +67,17 @@ export const StatsSection = (): JSX.Element => {
                       <span className="font-medium text-black">7</span>
                     </div>
                   ) : (
-                    <div className="relative flex items-center justify-center w-fit mt-[-1.00px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'SF_Pro-Medium',Helvetica] font-medium text-transparent text-[60px] sm:text-[80px] xl:text-[100px] text-center tracking-[-3.00px] sm:tracking-[-4.00px] xl:tracking-[-5.00px] leading-[60px] sm:leading-[80px] xl:leading-[100px] whitespace-nowrap">
+                    <div className="relative flex items-center pr-1 justify-center w-fit mt-[-1.00px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-sf-pro font-medium text-transparent text-[60px] sm:text-[80px] xl:text-[100px] text-center tracking-[-3.00px] sm:tracking-[-4.00px] xl:tracking-[-5.00px] leading-[60px] sm:leading-[80px] xl:leading-[100px] whitespace-nowrap">
                       {stat.value}
                     </div>
                   )}
 
-                  <div className="font-card-h2 text-white text-[length:var(--card-h2-font-size)] tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] relative w-fit mt-[-1.00px] font-[number:var(--card-h2-font-weight)] whitespace-nowrap [font-style:var(--card-h2-font-style)]">
+                  <div className="font-card-h2 text-white text-xl font-semibold ml-1 tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] relative w-fit mt-[-1.00px] font-[number:var(--card-h2-font-weight)] whitespace-nowrap [font-style:var(--card-h2-font-style)]">
                     {stat.unit}
                   </div>
                 </div>
 
-                <p className="relative flex items-center justify-center w-full font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-[length:var(--p1-font-size)] tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
+                <p className="relative flex items-center justify-start w-full font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-[length:var(--p1-font-size)] tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
                   {stat.description}
                 </p>
               </CardContent>

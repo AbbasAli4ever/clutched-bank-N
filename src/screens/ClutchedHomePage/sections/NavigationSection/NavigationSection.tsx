@@ -7,7 +7,7 @@ import { TextFade } from "@/components/animation/TextFade";
 
 export const NavigationSection = (): JSX.Element => {
   return (
-    <section className="relative w-full">
+    <section className="relative w-full mt-10">
 
 
       <img
@@ -29,7 +29,7 @@ export const NavigationSection = (): JSX.Element => {
       />
 
       <div className="relative z-10 flex flex-col items-center gap-8 md:gap-[50px] w-full max-w-[943px] mx-auto px-4 sm:px-6 md:px-8">
-        <div className="flex flex-col items-center w-full gap-4 mt-32 md:gap-5 sm:mt-40 md:mt-52 xl:mt-64">
+        <div className="flex flex-col items-center w-full gap-4 mt-32 md:gap-5 sm:mt-40 md:mt-52 xl:mt-72">
           <TextFade direction="up">
             <h1 className="w-full max-w-[672px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-black text-transparent text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-center tracking-none leading-tight md:leading-[72.8px] pb-2">
               The Era Of Outdated Banking Is Over

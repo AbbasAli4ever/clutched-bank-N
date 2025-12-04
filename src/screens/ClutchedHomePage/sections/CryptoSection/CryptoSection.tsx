@@ -115,7 +115,7 @@ export const CryptoSection = (): JSX.Element => {
             <br />
             Infrastructure Built In
           </h2>
-          <p className="w-full max-w-[518px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base md:text-lg xl:text-xl tracking-[0] leading-6 md:leading-7">
+          <p className="w-full max-w-[508px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base md:text-lg xl:text-xl tracking-[0] leading-6 md:leading-7">
             Seamlessly convert between fiat and crypto directly inside your
             Clutched account.Trade Bitcoin, Ethereum, USDC, and USDT with
             institutional-grade security through Fireblocks.

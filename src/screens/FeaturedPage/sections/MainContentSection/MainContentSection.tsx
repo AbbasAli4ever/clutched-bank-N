@@ -20,7 +20,7 @@ export const MainContentSection = (): JSX.Element => {
           data-aos="fade-up"
           data-aos-duration="1500"
         >
-          <div className="flex flex-col items-center gap-4 md:gap-5">
+          <div className="flex flex-col items-center gap-4 md:gap-5 mt-16">
             <TextFade direction="up">
             <h1 className="w-full max-w-[772px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-black text-transparent text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-center tracking-none leading-tight md:leading-[72.8px] pb-2 px-4">
                 Banking Features Built

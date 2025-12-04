@@ -34,17 +34,14 @@ export const RoiSection = (): JSX.Element => {
   return (
     <div className="relative w-full bg-[#111111]">
       <div className="flex flex-col items-center w-full gap-4 px-4 py-10 sm:gap-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 sm:py-12 md:py-16 xl:py-20">
-        <h2 className="relative flex items-center justify-center w-full text-[#e9c986] max-w-[618px] mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-e-9c-986 text-[28px] sm:text-[32px] md:text-[38px] xl:text-[46px] text-center tracking-[0.92px] leading-[1.2]">
+        <h2 className="relative flex items-center justify-center w-full text-[#e9c986] max-w-[618px] mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-bold text-e-9c-986 text-[28px] sm:text-[32px] md:text-[38px] xl:text-[46px] text-center tracking-[0.92px] leading-[1.2]">
           Your ROI in Real Numbers
         </h2>
 
-        <img
-          className="relative w-full max-w-[618px] h-0.5"
-          alt="Line stroke"
-          src="/line-9--stroke-.svg"
-        />
+                <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
 
-        <p className="relative flex items-center justify-center w-full max-w-[566px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-[length:var(--p1-font-size)] text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)] text-sm sm:text-base">
+
+        <p className="relative flex items-center justify-center w-full max-w-[536px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)] text-sm sm:text-base md:text-[21px]">
           Let&#39;s say you&#39;re spending $100K/month on your business. Here&#39;s
           what switching to Clutched Bank actually means for your bottom line:
         </p>

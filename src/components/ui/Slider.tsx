@@ -309,10 +309,7 @@ const Slider: React.FC<SliderProps> = ({ cards }) => {
         ))}
 
         {/* Left shadow overlay */}
-        <div className="absolute left-0 top-0 h-full w-[100px] sm:w-[150px] md:w-[200px] lg:w-[250px] xl:w-[300px] bg-gradient-to-r from-[#040406] via-[#040406]/80 to-transparent pointer-events-none z-30" />
-
-        {/* Right shadow overlay */}
-        <div className="absolute right-0 top-0 h-full w-[100px] sm:w-[150px] md:w-[200px] lg:w-[250px] xl:w-[300px] bg-gradient-to-l from-[#040406] via-[#040406]/80 to-transparent pointer-events-none z-30" />
+        
       </div>
 
       {/* dot navigation */}

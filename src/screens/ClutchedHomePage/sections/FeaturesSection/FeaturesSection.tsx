@@ -4,6 +4,7 @@ import { gsap } from "gsap";
 import { TextFade } from "@/components/animation/TextFade";
 import Lottie from "lottie-react";
 import AIPower from "../../../../../public/Animations/AIPower.json"
+import AIPower2 from "../../../../../public/Animations/animation3.json"
 
 export const FeaturesSection = (): JSX.Element => {
   return (
@@ -12,7 +13,7 @@ export const FeaturesSection = (): JSX.Element => {
         <h2 className="[text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-3xl md:text-4xl xl:text-[46px] text-center tracking-[0.46px] leading-tight md:leading-[51.4px]">
           A strong financial foundation
         </h2>
-        <div className="w-[90%] sm:w-[80%] md:w-[618px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+        <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
 
         <p className="w-full max-w-[566px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base md:text-lg xl:text-xl text-center leading-6 md:leading-7 tracking-[0]">
           Traditional banks force everyone into the same box—we build features
@@ -22,20 +23,24 @@ export const FeaturesSection = (): JSX.Element => {
 
       <div className="grid w-full grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 md:gap-8 place-items-center">
         <div data-aos="fade-up" data-aos-duration="700" data-aos-delay="0">
-          <FeatureCardStub />
+          <FeatureCardStub animation={AIPower2} />
         </div>
         <div data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
           <FeatureCardAnimated />
         </div>
         <div data-aos="fade-up" data-aos-duration="700" data-aos-delay="300">
-          <FeatureCardStub />
+          <FeatureCardStub animation={AIPower}/>
         </div>
       </div>
     </div>
   );
 };
 
-const FeatureCardStub = () => (
+interface FeatureCardStubProps {
+  animation?: object; // Lottie animation data type
+}
+
+const FeatureCardStub = ({ animation }: FeatureCardStubProps) => (
   <div className="card-moving-border rounded-[30px] speed-normal p-[1px] relative w-[90vw] sm:w-[350px] md:w-[330px] lg:w-[405.33px]">
 
     <Card className="w-full h-[453px] border-0 rounded-[30px] relative z-10 bg-black">
@@ -54,7 +59,7 @@ const FeatureCardStub = () => (
             <div className="absolute top-[calc(50.00%_-_49px)] left-[calc(50.00%_-_48px)] w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
             {/* Animation */}
             <Lottie
-        animationData={AIPower}
+        animationData={animation || AIPower}
         loop={true}
         autoplay={true}
         className="w-full"

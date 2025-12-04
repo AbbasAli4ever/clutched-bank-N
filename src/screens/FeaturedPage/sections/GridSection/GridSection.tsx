@@ -142,17 +142,18 @@ export const GridSection = (): JSX.Element => {
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
               <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
-                <div className="text-[#fff8c8] font-sf-pro font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
+                <div className="relative text-[#fff8c8] font-sf-pro font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
                   <NumberFlow
                   prefix="Upto "
                     value={isVisible ? 5 : 0}
                     format={{ trailingZeroDisplay: "stripIfInteger" }}
                     suffix="%"
                   />
-                </div>
-                <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-xs lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
+                  <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-white text-xs lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
                   Cashback On All Spending
                 </div>
+                </div>
+                
               </TextFade>
             </CardContent>
           </Card>
@@ -160,7 +161,7 @@ export const GridSection = (): JSX.Element => {
         </div>
 <div className="rounded-[36px] p-[6px] bg-[linear-gradient(to_bottom_left,#F2ECDB,#999999)] w-full lg:w-auto" data-aos="zoom-in" data-aos-duration="1500">
         <img
-          className="w-full lg:w-[400px] h-[400px] md:h-[500px] lg:h-[632px] rounded-[30px] object-cover"
+          className="w-full lg:w-[400px] h-[400px] md:h-[500px] lg:h-[620px] rounded-[30px] object-cover"
           alt="Rectangle"
           src="/FeatureSection/rectangle-34624552.png"
         />
@@ -171,17 +172,18 @@ export const GridSection = (): JSX.Element => {
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
               <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
-                <div className="text-[#fff8c8] font-sf-pro font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
+                <div className="relative text-[#fff8c8] font-sf-pro font-medium text-[60px] lg:text-[60px] xl:text-[100px] text-center tracking-[-1.20px] leading-[60px] lg:leading-[60px] xl:leading-[100px] whitespace-nowrap">
                   <NumberFlow
 
                     value={isVisible ? 3 : 0}
                     format={{ trailingZeroDisplay: "stripIfInteger" }}
                     suffix="k+"
                   />
+                  <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-white text-xs lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
+                  Happy Customers
                 </div>
-                <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-xs lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
-                  Cashback On All Spending
                 </div>
+                
               </TextFade>
             </CardContent>
           </Card>

@@ -50,7 +50,7 @@ export const InsuranceSection = (): JSX.Element => {
         {securityFeatures.map((feature, index) => (
           <Card
             key={index}
-            className="flex flex-col sm:flex-row w-full xl:w-[583px] xl:h-[168px] items-start sm:items-center gap-6 px-6 py-6 sm:py-6 rounded-[30px] overflow-hidden [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),url(/FeatureSection/security-card-2.png)_50%_50%_/_cover,linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]"
+            className="flex flex-col sm:flex-row w-full xl:w-[583px] xl:h-[168px] items-start sm:items-center gap-6 px-6 py-6 sm:py-6 rounded-[30px] border-[1px] border-[#424549] overflow-hidden [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),url(/FeatureSection/security-card-2.png)_50%_50%_/_cover,linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]"
             data-aos="fade-left"
             data-aos-duration="1200"
             data-aos-delay={index * 150}

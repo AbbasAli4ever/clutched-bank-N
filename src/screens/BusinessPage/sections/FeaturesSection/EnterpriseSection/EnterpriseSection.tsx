@@ -284,15 +284,12 @@ export const EnterpriseSection = (): JSX.Element => {
       className="flex flex-col w-full max-w-[1400px] mx-auto items-start gap-6 sm:gap-8 md:gap-10 xl:gap-[46px] px-4 sm:px-6 md:px-10 lg:px-16 xl:px-20 py-12 sm:py-16 md:py-24 lg:py-32 xl:py-40 relative rounded-[28px] overflow-hidden"
     >
       <div className="relative flex flex-col items-center w-full gap-4 sm:gap-5 xl:gap-6">
-        <h2 className="flex items-center justify-center w-full max-w-[618px] px-4 [text-shadow:4px_4px_20px_#b2862d66] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] text-transparent text-2xl sm:text-3xl md:text-4xl xl:text-[46px] text-center tracking-[0.92px] relative mt-[-1.00px] font-bold leading-tight sm:leading-snug xl:leading-[51.4px]">
+        <h2 className="flex items-center justify-center w-full max-w-[618px] px-4 [text-shadow:4px_4px_20px_#b2862d66] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display text-transparent text-2xl sm:text-3xl md:text-4xl xl:text-[46px] text-center tracking-[0.92px] relative mt-[-1.00px] font-bold leading-tight sm:leading-snug xl:leading-[51.4px]">
           Enterprise Features Without Enterprise Complexity
         </h2>
 
-        <img
-          className="relative w-full max-w-[618px] h-0.5 px-4"
-          alt="Line stroke"
-          src="/line-9--stroke-.svg"
-        />
+                <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+
 
         <p className="relative flex items-center justify-center w-full max-w-[566px] px-4 font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-sm sm:text-base xl:text-[length:var(--p1-font-size)] text-center tracking-[var(--p1-letter-spacing)] leading-relaxed xl:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
           Power when you need it. Simplicity when you don&#39;t.

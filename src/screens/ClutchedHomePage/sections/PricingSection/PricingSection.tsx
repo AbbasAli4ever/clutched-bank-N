@@ -40,7 +40,7 @@ export const PricingSection = (): JSX.Element => {
   }, []);
 
   return (
-    <div className="relative w-full h-auto min-h-[800px] sm:min-h-[900px] md:min-h-[1000px] xl:h-[1215px] overflow-hidden flex flex-col items-center justify-center px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24 xl:py-0">
+    <div className="relative w-full h-auto min-h-[800px] sm:min-h-[900px] md:min-h-[1000px] xl:h-[1050px] overflow-hidden flex flex-col items-center justify-center px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24 xl:py-0">
       <div className="absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 w-[80%] max-w-[974px] h-[400px] sm:h-[600px] md:h-[913px] opacity-70">
         <div
           ref={blurRef}
@@ -54,7 +54,7 @@ export const PricingSection = (): JSX.Element => {
           <br />
           for Your Business
         </h2>
-        <div className="w-[90%] sm:w-[80%] md:w-[618px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+        <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
         <p className="text-c-4c-4c-4 text-base sm:text-lg md:text-xl text-center leading-7 [font-family:'SF_Pro-Regular',Helvetica] font-normal tracking-[0] px-4">
           Start free, upgrade as you grow. No hidden fees.
         </p>
@@ -62,9 +62,9 @@ export const PricingSection = (): JSX.Element => {
 
       <TextFade direction="up">
         <div
-          className="font-bebas-neue absolute top-32 sm:top-40 md:top-48 xl:top-52 left-1/2 -translate-x-1/2 opacity-10 font-bold text-[80px] sm:text-[150px] md:text-[250px] xl:text-[404.9px] tracking-[5px] sm:tracking-[8px] xl:tracking-[10px] leading-[1.2] xl:leading-[364.4px] whitespace-nowrap bg-clip-text text-transparent bg-[linear-gradient(to_bottom,rgba(255,255,255,0.5)_5%,rgba(255,255,255,0)_70%)]"
+          className=" absolute top-32 sm:top-40 md:top-48 xl:top-48 left-[48%] -translate-x-1/2 opacity-10 font-bold text-[80px] sm:text-[150px] md:text-[250px] xl:text-[404.9px] tracking-[5px] sm:tracking-[8px] xl:tracking-[-5px] leading-[1.2] xl:leading-[364.4px] whitespace-nowrap bg-clip-text text-transparent bg-[linear-gradient(to_bottom,rgba(255,255,255,0.5)_5%,rgba(255,255,255,0)_70%)]"
         >
-          PRICING PLAN
+          PRICING
         </div>
       </TextFade>
 
@@ -201,7 +201,7 @@ export const PricingSection = (): JSX.Element => {
                     src={`/check-circle-1-1.png`}
                   />
                   <div
-                    className={`[font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#f9f4db] text-sm leading-[22px]`}
+                    className={`[font-family:'SF_Pro-Regular',Helvetica] font-normal text-black text-sm leading-[22px]`}
                   >
                     {feature}
                   </div>

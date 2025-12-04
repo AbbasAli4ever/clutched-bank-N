@@ -42,9 +42,9 @@ const businessCategories = [
 
 export const GridSection = (): JSX.Element => {
   return (
-    <div className="relative flex flex-col items-center w-full gap-8 px-4 py-16 sm:gap-10 md:gap-12 sm:px-6 md:px-10 lg:px-16 xl:px-20 sm:py-24 md:py-32 xl:py-40">
+    <div className="relative flex flex-col items-center w-full gap-8 px-4 py-16 sm:gap-10 md:gap-12 sm:px-6 md:px-10 lg:px-16 xl:px-20 sm:py-24 md:py-32 xl:py-24">
       <div className="flex flex-col w-full max-w-[807px] items-center gap-4 sm:gap-5 md:gap-6 relative px-2">
-        <h2 className="relative flex items-center justify-center w-full max-w-[595px] mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] [font-family:'Test_Domaine_Display_Condensed-Bold',Helvetica] font-bold text-white text-3xl sm:text-[36px] md:text-[40px] xl:text-[46px] text-center tracking-[0.46px] leading-tight sm:leading-[43.2px] md:leading-[48px] xl:leading-[51.4px]">
+        <h2 className="relative flex items-center justify-center w-full max-w-[595px] mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-bold text-white text-3xl sm:text-[36px] md:text-[40px] xl:text-[46px] text-center tracking-[0.46px] leading-tight sm:leading-[43.2px] md:leading-[48px] xl:leading-[51.4px]">
           Built for How You Actually Work
         </h2>
 

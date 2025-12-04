@@ -10,7 +10,6 @@ const navigationItems = [
   { label: "Home", href: "/" },
   { label: "Features", href: "/features" },
   { label: "Business", href: "/business" },
-  { label: "About", href: "/about" },
   { label: "Pricing", href: "/pricing" },
 ];
 
@@ -40,7 +39,7 @@ export const Navigation = (): JSX.Element => {
   }, [mobileMenuOpen]);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-[9999] flex items-center justify-between w-full px-4 sm:px-6 md:px-12 lg:px-16 xl:px-24 py-4 xl:py-5 bg-transparent">
+    <header className="fixed top-0 left-0 right-0 z-[9999] flex items-center justify-between w-full px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-4 xl:py-5 bg-transparent">
       <img className="w-[160px] sm:w-[200px] xl:w-[260px]" alt="Subtraction" src="/subtraction-5-1.svg" />
 
       {/* Desktop Navigation */}

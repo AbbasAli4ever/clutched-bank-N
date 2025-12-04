@@ -118,7 +118,7 @@ export const BankingSection = (): JSX.Element => {
   }, []);
 
   return (
-    <div ref={sectionRef} className="relative w-full py-12 overflow-hidden sm:py-20 xl:py-40 bg-app-background">
+    <div ref={sectionRef} className="relative w-full mt-10 py-12 overflow-hidden sm:py-20 xl:py-40 bg-app-background">
       <div className="absolute top-[calc(50.00%_-_333px)] left-[calc(50.00%_-_505px)] w-[1010px] h-[665px] hidden xl:block">
         <img
           className="absolute w-[97.45%] h-[97.57%] top-0 left-0"

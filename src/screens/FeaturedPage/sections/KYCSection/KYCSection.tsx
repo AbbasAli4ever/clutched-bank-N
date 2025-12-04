@@ -251,7 +251,7 @@ export const KYCSection = (): JSX.Element => {
         <div className="flex flex-col items-center gap-6 w-full max-w-[1280px] mx-auto">
           <TextFade
             direction="up"
-            className="flex flex-col items-center justify-between w-full gap-8 text-center lg:flex-row lg:gap-16 lg:text-left"
+            className="flex flex-col items-center justify-between w-full gap-8 text-center lg:flex-row lg:items-start lg:gap-16 lg:text-left"
           >
             <div className="mt-[-1.00px] w-auto lg:w-[480px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-transparent text-3xl md:text-[46px] leading-[1.2] md:leading-[51.4px]">
               <span className="text-white tracking-[0]">

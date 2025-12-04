@@ -44,6 +44,13 @@
     font-weight: 500;
     font-style: normal;
   }
+
+  @font-face {
+    font-family: "Playfair Display";
+    src: url("/fonts/PlayfairDisplay.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+  }
 }
 
 @layer utilities {
@@ -57,6 +64,10 @@
 
   .font-sf-pro {
     font-family: "SF Pro", sans-serif;
+  }
+
+  .font-playfair-display {
+    font-family: "Playfair Display", serif;
   }
 }
 

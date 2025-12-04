@@ -30,13 +30,13 @@ const testimonials = [
 
 export const TestimonialsSliderSection = (): JSX.Element => {
   return (
-    <div className="relative w-full min-h-[962px] h-auto bg-[#040406] overflow-hidden xl:overflow-visible py-8 md:py-12 lg:py-16 xl:h-[962px]">
+    <div className="relative w-full min-h-[962px] h-auto overflow-hidden xl:overflow-visible py-8 md:py-12 lg:py-16 xl:h-[962px]">
       <div className="flex flex-col w-full max-w-[1280px] h-auto xl:h-[642px] gap-8 md:gap-10 lg:gap-0 items-center mx-auto px-4 md:px-6 lg:px-8">
         <TextFade direction="up" className="flex flex-col w-full max-w-[807px] items-center gap-4 md:gap-5 lg:gap-6 relative">
           <h2 className="w-full max-w-[595px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-[28px] sm:text-[32px] md:text-[38px] lg:text-[42px] xl:text-[46px] text-center tracking-[0.46px] leading-tight md:leading-[51.4px] px-4">
             Real words real impact
           </h2>
-        <div className="w-[90%] sm:w-[80%] md:w-[618px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+        <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
           <p className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base sm:text-lg md:text-xl text-center tracking-[0] leading-6 md:leading-7 px-4">
             See what businesses are achieving with Clutched Bank.
           </p>

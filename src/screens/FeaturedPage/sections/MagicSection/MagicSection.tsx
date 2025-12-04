@@ -377,9 +377,9 @@ export const MagicSection = (): JSX.Element => {
           src="/FeatureSection/line-9--stroke-.svg"
         />
 
-        <TextFade direction="up" className="relative flex items-center justify-center w-full max-w-[566px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-md xl:text-xl text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
+        <TextFade direction="up" className="relative flex items-center justify-center w-full max-w-[545px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-md xl:text-xl text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
           <span>Powered by OpenAI GPT-4, AWS Bedrock, and Amazon SageMaker, Clutched
-          Bank&#39;s AI doesn&#39;t just answer questions-it predicts problems
+          Bank&#39;s AI doesn&#39;t just answer questions -it predicts problems
           before they happen.</span>
         </TextFade>
       </div>

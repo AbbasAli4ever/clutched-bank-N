@@ -115,8 +115,8 @@ export const FooterSection = (): JSX.Element => {
         </div>
       </div>
 
-      <div className="flex flex-col items-center justify-between w-full gap-6 px-8 py-8 md:flex-row md:items-start md:px-20 md:py-12">
-        <TextFade direction="up" className="flex flex-col items-center gap-6 md:flex-row md:items-start">
+      <div className="flex flex-col items-center justify-center w-full gap-6 px-8 py-8 md:flex-row md:items-start md:px-20 md:pt-12 md:pb-4">
+        <TextFade direction="up" className="flex flex-col items-center w-full justify-between gap-6 md:flex-row  md:items-start">
           <p className="[font-family:'SF_Pro-Light',Helvetica] font-light text-[#f9f9db] text-lg sm:text-xl text-center tracking-[-0.40px] leading-[30px] whitespace-nowrap">
             © 2025 Future Nine. All rights reserved.
           </p>
@@ -135,7 +135,7 @@ export const FooterSection = (): JSX.Element => {
         </TextFade>
       </div>
 
-      <div className="w-full h-auto bg-[linear-gradient(108deg,rgba(9,8,17,1)_0%,rgba(255,255,255,1)_48%,rgba(9,8,17,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] opacity-10 [font-family:'SF_Pro-Black',Helvetica] font-black text-transparent text-[70px] sm:text-[120px] md:text-[160px] lg:text-[200px] xl:text-[290.9px] text-center tracking-[-10px] md:tracking-[-20px] leading-tight xl:leading-[336.5px] overflow-hidden">
+      <div className="w-full h-auto bg-[linear-gradient(160deg,rgba(9,8,17,0.5)_0%,rgba(255,255,255,1)_28%,rgba(9,8,17,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] opacity-10 [font-family:'SF_Pro-Black',Helvetica] font-black text-transparent text-[70px] sm:text-[120px] md:text-[160px] lg:text-[200px] xl:text-[290.9px] text-center tracking-[-10px] md:tracking-[10px] overflow-hidden leading-[0.8]">
         CLUTHED
       </div>
     </footer>

@@ -9,19 +9,19 @@ export const SecureSection = (): JSX.Element => {
         <CardContent className="relative w-full h-auto min-h-[400px] sm:min-h-[500px] md:min-h-[600px] lg:h-[650px] xl:h-[678px] p-0">
           {/* Decorative images - hidden on mobile and small screens */}
           <img
-            className="hidden xl:block absolute top-[429px] left-[314px] w-[127px] h-[249px]"
+            className="hidden xl:block absolute top-[460px] left-[314px] w-[127px] h-[300px]"
             alt="Group"
             src="/BusinessSection/group-1171274955.png"
           />
 
           <img
-            className="hidden xl:block absolute top-0 left-[530px] w-[127px] h-[312px]"
+            className="hidden xl:block absolute -top-[40px] left-[530px] w-[127px] h-[355px]"
             alt="Group"
             src="/BusinessSection/group-1171274958.png"
           />
 
           <img
-            className="hidden xl:block absolute top-[457px] left-10 w-[127px] h-[221px]"
+            className="hidden xl:block absolute top-[470px] left-10 w-[127px] h-[290px]"
             alt="Group"
             src="/BusinessSection/group-1171274957.png"
           />
@@ -43,7 +43,7 @@ export const SecureSection = (): JSX.Element => {
             <Card className="w-[calc(100%_-_24px)] sm:w-[calc(100%_-_32px)] md:w-[calc(100%_-_40px)] xl:w-[468px] absolute bottom-4 sm:bottom-5 md:bottom-6 xl:top-[335px] left-1/2 -translate-x-1/2 xl:left-[calc(50.00%_-_234px)] xl:translate-x-0 bg-[#ffffff4c] rounded-[15px] sm:rounded-[18px] xl:rounded-[20px] overflow-hidden backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
               <CardContent className="flex flex-col items-start gap-2.5 p-3 sm:p-4 md:p-5 xl:p-6">
                 <div className="relative flex flex-col items-start w-full gap-1.5 sm:gap-2">
-                  <h3 className="relative w-full mt-[-1.00px] font-card-h2 font-[number:var(--card-h2-font-weight)] text-black text-sm sm:text-base md:text-lg xl:text-[length:var(--card-h2-font-size)] tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
+                  <h3 className="relative w-full mt-[-1.00px] font-card-h2 font-[number:var(--card-h2-font-weight)] text-black text-sm sm:text-base md:text-lg xl:text-xl font-semibold tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
                     Secured &amp; Safe Payments
                   </h3>
 
