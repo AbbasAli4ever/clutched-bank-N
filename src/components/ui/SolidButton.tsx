@@ -8,15 +8,15 @@ interface SolidButtonProps {
 
 const SolidButton: FC<SolidButtonProps> = ({ children, onClick, className }) => {
   return (
-    <div className="moving-border border-medium speed-fast rounded-full p-[0px] overflow-visible">
+    <div className="moving-border w-full sm:w-auto border-medium speed-fast rounded-full p-[0px] overflow-visible">
       <button
         onClick={onClick}
         className={`
-          h-auto px-4 py-3 rounded-[888px] overflow-hidden relative
+          h-auto px-1 sm:px-4 py-3 rounded-[888px] overflow-hidden relative
           bg-transparent border border-transparent
           hover:shadow-[0_0_12px_rgba(238,217,136,0.40)]
           transition-all duration-[500ms] ease-in-out
-          inline-flex items-center justify-center group
+          flex items-center justify-center group
 
           before:content-[''] before:absolute before:inset-[-8px]
           before:rounded-[900px]
@@ -39,8 +39,8 @@ const SolidButton: FC<SolidButtonProps> = ({ children, onClick, className }) => 
         {/* Gradient background that shrinks away on hover */}
         <div
           className="
-          absolute top-[-113px] left-0 right-0
-          w-full h-[250px] rounded-full
+          absolute top-[-113px] -left-2 -right-2
+          w-[120%] h-[250px] rounded-full
           bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)]
           pointer-events-none transition-[width] duration-[600ms] ease-in-out origin-left z-[1]
           group-hover:w-0

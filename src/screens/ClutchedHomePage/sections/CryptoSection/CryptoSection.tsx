@@ -122,8 +122,8 @@ export const CryptoSection = (): JSX.Element => {
           </p>
         </TextFade>
 
-        <TextFade direction="up">
-          <div className="flex flex-col items-start w-full gap-4 sm:flex-row sm:gap-5 sm:w-auto">
+        <TextFade direction="up" className="w-full">
+          <div className="flex flex-row items-start w-full gap-2 sm:flex-row sm:gap-5 sm:w-auto">
             <SolidButton className="w-full sm:w-auto">Open Account</SolidButton>
             <OutlinedButton className="w-full sm:w-auto">
               Contact Sales
@@ -147,12 +147,12 @@ export const CryptoSection = (): JSX.Element => {
           {/* Card content */}
 
           <CardContent className="flex flex-col items-center w-full gap-4 p-0">
-            <div className="relative flex h-[159px] items-start justify-between p-6 w-full bg-[#140f05] rounded-[20px]">
-              <div className="flex flex-col items-start flex-1 gap-6">
+            <div className="relative flex h-[129px] sm:h-[159px] items-start justify-between p-6 w-full bg-[#140f05] rounded-[20px]">
+              <div className="flex flex-col items-start flex-1 gap-2 sm:gap-6">
                 <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-xs tracking-[1.00px] leading-[15.6px]">
                   Swap
                 </div>
-                <div className="relative flex flex-col items-start w-full gap-3">
+                <div className="relative flex flex-col items-start w-full gap-0 sm:gap-3">
                   <div className="flex items-center [font-family:'SF_Pro-Bold',Helvetica] font-normal text-3xl sm:text-4xl md:text-5xl tracking-[-0.96px] leading-[52px]">
                     {editingField === "btc" ? (
                       <input
@@ -182,7 +182,7 @@ export const CryptoSection = (): JSX.Element => {
                 </div>
                 
               </div>
-              <div className="flex items-center gap-4 p-2 bg-[#140f05] rounded-[555px]">
+              <div className="flex items-start gap-4 p-0 sm:p-2 bg-[#140f05] rounded-[555px]">
                 <div className="flex items-center gap-1">
                   <img className="w-4 h-4" alt="Btc" src="/btc.svg" />
                   <div className="[font-family:'SF_Pro-Medium',Helvetica] font-medium text-c-4c-4c-4 text-sm tracking-[0] leading-6 whitespace-nowrap">
@@ -206,8 +206,8 @@ export const CryptoSection = (): JSX.Element => {
                   </div>
             </div>
 
-            <div className="relative flex h-[159px] items-start justify-between p-6 w-full bg-[#140f05] rounded-[20px]">
-              <div className="flex flex-col items-start flex-1 gap-6">
+            <div className="relative flex h-[129px] sm:h-[159px] items-start justify-between p-6 w-full bg-[#140f05] rounded-[20px]">
+              <div className="flex flex-col items-start flex-1 gap-2 sm:gap-6">
                 <div className="[font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-xs tracking-[1.00px] leading-[15.6px]">
                   Get
                 </div>
@@ -241,7 +241,7 @@ export const CryptoSection = (): JSX.Element => {
 
                 </div>
               </div>
-              <div className="flex items-center gap-4 p-2 bg-[#140f05] rounded-[555px]">
+              <div className="flex items-center gap-4 p-0 sm:p-2 bg-[#140f05] rounded-[555px]">
                 <div className="flex items-center gap-1">
                   <img
                     className="w-4 h-4"

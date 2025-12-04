@@ -8,12 +8,12 @@ import AIPower2 from "../../../../../public/Animations/animation3.json"
 
 export const FeaturesSection = (): JSX.Element => {
   return (
-    <div className="flex flex-col items-center w-full max-w-[1290px] gap-8 px-4 py-12 md:gap-12 sm:px-6 md:px-8 lg:px-0 md:py-16 xl:py-20">
-      <TextFade direction="up" className="flex flex-col items-center gap-4 md:gap-6 w-full max-w-[595px] px-4">
+    <div className="flex flex-col items-center w-full max-w-[1290px] gap-8 px-4 py-0 sm:py-12 md:gap-12 sm:px-6 md:px-8 lg:px-0 md:py-16 xl:py-20">
+      <TextFade direction="up" className="flex flex-col items-center gap-4 md:gap-6 w-full max-w-[595px] px-0 sm:px-4">
         <h2 className="[text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-3xl md:text-4xl xl:text-[46px] text-center tracking-[0.46px] leading-tight md:leading-[51.4px]">
           A strong financial foundation
         </h2>
-        <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+        <div className="w-[250px] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
 
         <p className="w-full max-w-[566px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-c-4c-4c-4 text-base md:text-lg xl:text-xl text-center leading-6 md:leading-7 tracking-[0]">
           Traditional banks force everyone into the same box—we build features

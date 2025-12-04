@@ -40,7 +40,7 @@ export const PricingSection = (): JSX.Element => {
   }, []);
 
   return (
-    <div className="relative w-full h-auto min-h-[800px] sm:min-h-[900px] md:min-h-[1000px] xl:h-[1050px] overflow-hidden flex flex-col items-center justify-center px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24 xl:py-0">
+    <div className="relative w-full h-auto min-h-[800px] sm:min-h-[900px] md:min-h-[1000px] xl:h-[1050px] overflow-hidden flex flex-col items-center justify-center px-4 sm:px-6 md:px-8 py-8 sm:py-16 sm:py-20 md:py-24 xl:py-0">
       <div className="absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 w-[80%] max-w-[974px] h-[400px] sm:h-[600px] md:h-[913px] opacity-70">
         <div
           ref={blurRef}
@@ -49,12 +49,10 @@ export const PricingSection = (): JSX.Element => {
       </div>
 
       <TextFade direction="up" className="relative z-10 flex flex-col items-center justify-center w-full gap-4 mb-8 xl:absolute sm:gap-6 sm:mb-10 md:mb-12 xl:mb-0 xl:top-16">
-        <h2 className="[text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-[28px] sm:text-[36px] md:text-[42px] xl:text-[46px] text-center tracking-[0.46px] leading-[1.2] px-4">
-          See the Price Love the Features Built
-          <br />
-          for Your Business
+        <h2 className="[text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold w-full max-w-[680px] text-white text-[26px] sm:text-[36px] md:text-[42px] xl:text-[46px] text-center tracking-[0.46px] leading-[1.2] px-4">
+          See the Price Love the Features Built for Your Business
         </h2>
-        <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
+        <div className="w-[250px] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
         <p className="text-c-4c-4c-4 text-base sm:text-lg md:text-xl text-center leading-7 [font-family:'SF_Pro-Regular',Helvetica] font-normal tracking-[0] px-4">
           Start free, upgrade as you grow. No hidden fees.
         </p>
@@ -156,7 +154,7 @@ export const PricingSection = (): JSX.Element => {
           </div>
           </TextFade>
 
-          <div className="flex w-full xl:w-[290px] h-auto xl:h-[499px] flex-col items-start gap-6 rounded-[30px] bg-[linear-gradient(229deg,rgba(158,109,56,1)_15%,rgba(233,184,110,1)_50%,rgba(157,105,51,1)_86%,rgba(104,62,35,1)_100%)] p-6 sm:p-8 xl:p-0 xl:bg-none">
+          <div className="flex w-full xl:w-[290px] h-[600px] xl:h-[499px] flex-col items-start gap-6 rounded-[30px] bg-[linear-gradient(229deg,rgba(158,109,56,1)_15%,rgba(233,184,110,1)_50%,rgba(157,105,51,1)_86%,rgba(104,62,35,1)_100%)] px-6 py-12 sm:px-8 sm:py-8 xl:px-0 xl:py-0 xl:bg-none">
             <TextFade direction="up" className="relative w-[129px] h-[78px]">
               <div className="w-[46.51%] [text-shadow:5px_4px_50px_#000000] text-white absolute top-[26px] left-0 h-[52px] flex items-center justify-center [font-family:'SF_Pro-Medium',Helvetica] font-medium text-5xl tracking-[-0.96px] leading-[52px] whitespace-nowrap">
                 $9

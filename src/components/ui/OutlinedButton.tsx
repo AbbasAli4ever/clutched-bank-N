@@ -11,8 +11,8 @@ const OutlinedButton: FC<OutlinedButtonProps> = ({ children, onClick, className 
     <button
       onClick={onClick}
       className={`
-        h-auto inline-flex items-center justify-center gap-2.5
-        px-4 py-3 relative rounded-[888px] overflow-hidden
+        h-auto flex items-center justify-center gap-2.5
+        px-1 sm:px-4 py-3 relative rounded-[888px] overflow-hidden
         hover:bg-white/10 transition-colors border-2 border-white
         ${className || ""}
       `}
