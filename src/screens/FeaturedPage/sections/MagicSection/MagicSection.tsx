@@ -8,7 +8,7 @@ import 'swiper/css';
 import { TextFade } from "@/components/animation/TextFade";
 import Lottie from "lottie-react";
 import AIPower from "../../../../../public/Animations/AIPower.json"
-
+import AIPower2 from "../../../../../public/Animations/animation3.json"
 
 export const MagicSection = (): JSX.Element => {
   const cardsRef = useRef<HTMLDivElement>(null);
@@ -97,8 +97,8 @@ export const MagicSection = (): JSX.Element => {
   const featureCards = [
     {
       id: 1,
-      title: "AI-Powered Intelligence",
-      description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
+      title: "Conversational Banking",
+      description: '"Send $5,000 to Sarah for the design work." Done. No forms. No clicks. Just ask',
       content: (
         <div className="h-[254px] flex flex-col items-center justify-center relative mt-[-0.2px] rounded-[30px] overflow-hidden">
           <div ref={cardsRef} className="relative w-[90%] mt-10 h-full flex items-center justify-center">
@@ -142,8 +142,8 @@ export const MagicSection = (): JSX.Element => {
     },
     {
       id: 2,
-      title: "AI-Powered Intelligence",
-      description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
+      title: "Fraud Detection That Works",
+      description: "Real-time analysis of every transaction. Suspicious patterns flagged instantly. Your money protected before problems start.",
       content: (
         <div className="flex items-center justify-center h-[254px] relative mt-[-0.2px] rounded-[30px] overflow-hidden">
           <img
@@ -153,7 +153,7 @@ export const MagicSection = (): JSX.Element => {
           />
           <div className="absolute top-[calc(50.00%_-_49px)] left-1/2 -translate-x-1/2 w-[98px] h-[98px] bg-[#eabeff4c] rounded-[30px] blur-[21px]" />
 <Lottie
-        animationData={AIPower}
+        animationData={AIPower2}
         loop={true}
         autoplay={true}
         className="w-full"
@@ -162,11 +162,23 @@ export const MagicSection = (): JSX.Element => {
     },
     {
       id: 3,
-      title: "AI-Powered Intelligence",
-      description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
+      title: "Conversational Banking",
+      description: '"Send $5,000 to Sarah for the design work." Done. No forms. No clicks. Just ask',
       content: (
         <div className="h-[254px] flex items-center justify-center relative mt-[-0.2px] rounded-[30px] overflow-hidden">
-          <Card className="inline-flex flex-col items-start mt-4 gap-7 p-4 bg-gradient-to-b from-[#827f7a] to-[#10100e] rounded-xl shadow-[0px_4px_55px_#00000040] scale-90 md:scale-[1.1] origin-top">
+          <Card className="inline-flex flex-col items-start mt-4 gap-7 p-4 bg-gradient-to-b from-[#827f7a] to-[#10100e] rounded-xl shadow-[0px_4px_55px_#00000040] scale-90 md:scale-[1.1] origin-top relative">
+            {/* Small card 1 - Received from John */}
+            <div className="absolute bottom-10 -left-[10%] bg-gradient-to-r z-10 from-[#c9a866] to-[#b8985a] rounded-lg px-3 py-2 shadow-lg">
+              <div className="text-[9px] text-black font-light">Received from John</div>
+              <div className="text-sm font-semibold text-white">USD 60k</div>
+            </div>
+
+            {/* Small card 2 - Received from Akinpelu */}
+            <div className="absolute top-6 -right-[10%] bg-gradient-to-r z-10 from-[#c9a866] to-[#b8985a] rounded-lg px-3 py-2 shadow-lg">
+              <div className="text-[9px] text-black font-light">Received from Akinpelu</div>
+              <div className="text-sm font-semibold text-white">USD 20k</div>
+            </div>
+
             <CardContent className="flex flex-col w-full p-0 gap-7">
               <div className="flex flex-col w-[118px] items-start gap-[6px]">
                 <div className="relative text-white w-fit mt-[-1.00px] mr-[-1.00px] opacity-70 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-app-background text-[13px] tracking-[0] leading-[normal] whitespace-nowrap">
@@ -216,13 +228,14 @@ export const MagicSection = (): JSX.Element => {
               </div>
             </CardContent>
           </Card>
+
         </div>
       )
     },
   {
     id: 4,
-    title: "AI-Powered Intelligence",
-    description: "Banking assistant powered by GPT-4 handles transactions through natural language, detects fraud in real-time, and provides predictive analytics.",
+    title: "Predictive Cash Flow",
+    description: "Know your balance next week, next month, next quarter. Make decisions with confidence, not guesswork.",
             content: (
         <div className="flex items-center justify-center h-[254px] relative mt-[-0.2px] rounded-[30px] overflow-hidden">
           <img
@@ -366,7 +379,7 @@ export const MagicSection = (): JSX.Element => {
   return (
     <div className="flex flex-col items-center w-full gap-12 px-6 py-20 overflow-hidden md:px-10 lg:px-20 lg:py-40">
       <div className="flex flex-col items-center gap-6 w-full max-w-[1280px] mx-auto">
-         <TextFade direction="up" className="relative flex flex-col gap-3 w-full self-stretch [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-[46px] text-center tracking-[0.92px] leading-[51.4px]">
+         <TextFade direction="up" className="relative flex flex-col gap-3 w-full self-stretch [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-white text-[25px] sm:text-[46px] text-center tracking-[0.92px] leading-[20px] sm:leading-[51.4px]">
             <span>Banking Should Feel Like <span className="text-[#e9c986]">Magic</span>.</span>
            
             <span>Now It Does</span>
@@ -385,7 +398,7 @@ export const MagicSection = (): JSX.Element => {
       </div>
 
       {isMobile ? (
-        <div className="flex flex-col items-center w-full gap-6">
+        <div className="flex flex-col items-center w-full gap-2 sm:gap-6">
           {featureCards.map((card) => (
             <FeatureCardItem key={card.id} card={card} />
           ))}

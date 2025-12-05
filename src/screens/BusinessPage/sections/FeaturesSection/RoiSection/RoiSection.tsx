@@ -33,7 +33,7 @@ const roiStats = [
 export const RoiSection = (): JSX.Element => {
   return (
     <div className="relative w-full bg-[#111111]">
-      <div className="flex flex-col items-center w-full gap-4 px-4 py-10 sm:gap-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 sm:py-12 md:py-16 xl:py-20">
+      <div className="flex flex-col items-center w-full gap-4 px-4 pt-10 pb-4 sm:gap-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 sm:py-12 md:py-16 xl:py-20">
         <h2 className="relative flex items-center justify-center w-full text-[#e9c986] max-w-[618px] mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-bold text-e-9c-986 text-[28px] sm:text-[32px] md:text-[38px] xl:text-[46px] text-center tracking-[0.92px] leading-[1.2]">
           Your ROI in Real Numbers
         </h2>
@@ -41,13 +41,13 @@ export const RoiSection = (): JSX.Element => {
                 <div className="w-[90%] sm:w-[80%] md:w-[438px] h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
 
 
-        <p className="relative flex items-center justify-center w-full max-w-[536px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)] text-sm sm:text-base md:text-[21px]">
+        <p className="relative flex items-center justify-center w-full max-w-[536px] font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)] text-[18px] sm:text-base md:text-[21px]">
           Let&#39;s say you&#39;re spending $100K/month on your business. Here&#39;s
           what switching to Clutched Bank actually means for your bottom line:
         </p>
       </div>
 
-      <div className="relative w-full px-4 py-10 sm:px-8 md:px-12 lg:px-16 xl:px-20 sm:py-12 md:py-16 xl:py-20">
+      <div className="relative w-full px-6 py-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 sm:py-12 md:py-16 xl:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 md:gap-16 lg:gap-24 xl:gap-[600px] w-full max-w-[1280px] mx-auto">
           <div className="flex flex-col items-start gap-8 sm:gap-10 md:gap-12 xl:gap-16">
             {roiStats.slice(0, 2).map((stat, index) => (
@@ -55,7 +55,7 @@ export const RoiSection = (): JSX.Element => {
                 key={index}
                 className="flex flex-col items-start gap-4 sm:gap-5 xl:gap-6 w-full max-w-[395px]"
               >
-                <div className="relative w-fit mt-[-1.00px] [font-family:'Inter',Helvetica] font-bold text-white text-[18px] sm:text-[38px] md:text-[42px] xl:text-[48.2px] tracking-[-1.20px] leading-[1.2] whitespace-nowrap">
+                <div className="relative w-fit mt-[-1.00px] [font-family:'Inter',Helvetica] font-bold text-white text-[22px] sm:text-[38px] md:text-[42px] xl:text-[48.2px] tracking-[-1.20px] leading-[1.2] whitespace-nowrap">
                   {stat.value}
                   {stat.suffix && (
                     <span className="text-base sm:text-lg md:text-xl xl:text-2xl tracking-[-0.14px] font-normal">
@@ -83,7 +83,7 @@ export const RoiSection = (): JSX.Element => {
                 key={index}
                 className="flex flex-col items-start gap-4 sm:gap-5 xl:gap-6 w-full max-w-[395px]"
               >
-                <div className="relative w-fit mt-[-1.00px] [font-family:'Inter',Helvetica] font-bold text-white text-[18px] sm:text-[38px] md:text-[42px] xl:text-[48.2px] tracking-[-1.20px] leading-[1.2] whitespace-nowrap">
+                <div className="relative w-fit mt-[-1.00px] [font-family:'Inter',Helvetica] font-bold text-white text-[22px] sm:text-[38px] md:text-[42px] xl:text-[48.2px] tracking-[-1.20px] leading-[1.2] whitespace-nowrap">
                   {stat.value}
                   {stat.suffix && (
                     <span className="text-base sm:text-lg md:text-xl xl:text-2xl tracking-[-0.14px] font-normal">

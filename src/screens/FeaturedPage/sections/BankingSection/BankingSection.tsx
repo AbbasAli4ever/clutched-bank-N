@@ -118,7 +118,7 @@ export const BankingSection = (): JSX.Element => {
   }, []);
 
   return (
-    <div ref={sectionRef} className="relative w-full mt-10 py-12 overflow-hidden sm:py-20 xl:py-40 bg-app-background">
+    <div ref={sectionRef} className="relative w-full mt-0 sm:mt-10 pt-0 sm:pt-12 pb-12 overflow-hidden sm:py-20 xl:py-40 bg-app-background">
       <div className="absolute top-[calc(50.00%_-_333px)] left-[calc(50.00%_-_505px)] w-[1010px] h-[665px] hidden xl:block">
         <img
           className="absolute w-[97.45%] h-[97.57%] top-0 left-0"
@@ -127,7 +127,7 @@ export const BankingSection = (): JSX.Element => {
         />
       </div>
 
-      <div className="flex flex-col w-full max-w-[1280px] mx-auto items-center gap-8 sm:gap-12 px-4 sm:px-8 xl:px-20">
+      <div className="flex flex-col w-full max-w-[1280px] mx-auto items-center gap-6 sm:gap-12 px-4 sm:px-8 xl:px-20">
         <div className="flex flex-col w-full max-w-[793px] items-start gap-6">
           <TextFade direction="up" className="flex flex-col w-full gap-3">
             <div className="relative text-[#e9c986] flex items-center justify-center text-lg sm:text-xl xl:text-[26px] font-semibold self-stretch mt-[-1.00px] text-center">
@@ -142,7 +142,7 @@ export const BankingSection = (): JSX.Element => {
           </TextFade>
         </div>
 
-        <div className="grid w-full grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3 xl:flex xl:items-start xl:justify-center sm:gap-8 xl:gap-8 xl:w-auto place-items-center lg:place-items-start">
+        <div className="grid w-full grid-cols-1 gap-2 md:grid-cols-2 xl:grid-cols-3 xl:flex xl:items-start xl:justify-center sm:gap-8 xl:gap-8 xl:w-auto place-items-center lg:place-items-start">
           <div className="card-moving-border rounded-[20px] xl:rounded-[30px] speed-normal p-[1px] relative w-full max-w-[405.33] xl:w-[405.33px]" data-aos="fade-up" data-aos-duration="1200">
             <Card className="w-full h-auto min-h-[380px] xl:h-[453px] border-0 rounded-[20px] xl:rounded-[30px] relative z-10 bg-black">
               <CardContent className="relative w-full h-full p-0 rounded-[20px] xl:rounded-[30px]">
@@ -154,7 +154,7 @@ export const BankingSection = (): JSX.Element => {
                     <Card className="justify-center mt-2 mx-auto self-stretch w-[90%] md:w-[85%] border border-[#383632] rounded-[15px] sm:rounded-[20px] flex flex-col items-center gap-2 p-4 md:p-3 xl:p-6 [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),url(/FeatureSection/security-card-2.png)_50%_50%_/_cover,linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]">
                       <CardContent className="flex flex-col w-full gap-2 p-0 sm:gap-3">
                         <div className="flex flex-col items-center w-full gap-2">
-                          <div className="relative flex items-center text-lg sm:text-xl xl:text-[25px] justify-center self-stretch mt-[-1.00px] font-card-h2 font-[number:var(--card-h2-font-weight)] text-white text-center tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
+                          <div className="relative flex items-center text-xl sm:text-xl xl:text-[25px] justify-center self-stretch mt-[-1.00px] font-card-h2 font-[number:var(--card-h2-font-weight)] text-white text-center tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
                             Batch Payment Successful
                           </div>
 
@@ -214,7 +214,7 @@ export const BankingSection = (): JSX.Element => {
                     <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
                     <TextFade direction="up" className="flex flex-col items-start self-stretch w-full gap-2">
                       <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-lg sm:text-xl xl:text-2xl tracking-[0] leading-[31.2px]">
-                        AI-Powered Intelligence
+                        Local Account Details Everywhere
                       </h3>
                       <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-sm sm:text-base tracking-[0] leading-6">
                         Get paid like a local in every major market. No more losing clients to "international transfer fees."
@@ -232,7 +232,7 @@ export const BankingSection = (): JSX.Element => {
                   <div className="mt-[-120px] xl:mt-[-169.0px] w-[90px] xl:w-[122.88px] h-[480px] xl:h-[655.23px] ml-[120px] xl:ml-[162.1px] bg-[#e8f4ff] rotate-[-61.76deg] blur-[40px] xl:blur-[58.55px]" />
                 </div>
                 <div className="h-full min-h-[380px] xl:h-[453px] flex flex-col gap-[0.2px] rounded-[20px] xl:rounded-[30px] overflow-hidden shadow-[inset_20px_20px_84px_#c786201a,inset_-20px_-20px_44px_#d5c48f14] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(180deg,rgba(95,55,17,0.01)_0%,rgba(135,85,36,0.01)_23%,rgba(172,124,62,0.01)_50%,rgba(204,171,99,0.01)_80%,rgba(229,204,124,0.01)_100%)] absolute top-0 left-0 w-full">
-                  <div className="h-auto min-h-[220px] xl:h-[254px] flex flex-col items-center justify-center relative mt-[-0.2px] rounded-[20px] xl:rounded-[30px] overflow-hidden py-4 xl:py-0">
+                  <div className="h-auto min-h-[220px] xl:h-[254px] flex flex-col items-center justify-center relative mt-[-0.2px] rounded-[20px] xl:rounded-[30px] overflow-hidden pt-4 pb-0 sm:pb-4 xl:py-0">
                     <Card className="justify-center mt-2 mx-auto self-stretch w-[90%] bg-[#fdf9f3] border border-[#383632] rounded-[15px] sm:rounded-[20px] flex flex-col items-center gap-2 px-4 sm:px-6 py-6 sm:py-8">
                                 <CardContent className="flex flex-col w-full gap-4 p-0 sm:gap-6">
                                   <div className="inline-flex items-center justify-center gap-[8px] sm:gap-[11.63px]">
@@ -271,13 +271,12 @@ export const BankingSection = (): JSX.Element => {
                   <div className="flex mr-[0.3px] flex-1 max-h-[185px] flex-col w-full items-start gap-4 sm:gap-6 pt-0 pb-4 sm:pb-6 px-4 sm:px-6">
                     <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
                     <TextFade direction="up" className="flex flex-col items-start self-stretch w-full gap-2">
-                      <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-lg sm:text-xl xl:text-2xl tracking-[0] leading-[31.2px]">
-                        AI-Powered Intelligence
+                      <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-lg sm:text-xl xl:text-2xl tracking-[0] leading-[25px] sm:leading-[31.2px]">
+                        Same-Day Domestic, Next-Day International
                       </h3>
                       <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-sm sm:text-base tracking-[0] leading-6">
-                        Banking assistant powered by GPT-4 handles transactions
-                        through natural language, detects fraud in real-time,
-                        and provides predictive analytics.
+                        Your money moves at internet speed, not banking speed. Send $10,000 to London faster than your lunch delivery.
+
                       </p>
                     </TextFade>
                   </div>
@@ -296,7 +295,7 @@ export const BankingSection = (): JSX.Element => {
                     <Card className="justify-center mt-2 mx-auto self-stretch w-[90%] md:w-[85%] border border-[#383632] rounded-[15px] sm:rounded-[20px] flex flex-col items-center gap-2 p-4 md:p-3 xl:p-6 [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),url(/FeatureSection/security-card-2.png)_50%_50%_/_cover,linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]">
                       <CardContent className="flex flex-col w-full gap-2 p-0 sm:gap-3">
                         <div className="flex flex-col items-center w-full gap-2">
-                          <div className="relative flex items-center text-lg sm:text-xl xl:text-[25px] justify-center self-stretch mt-[-1.00px] font-card-h2 font-[number:var(--card-h2-font-weight)] text-white text-center tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
+                          <div className="relative flex items-center text-xl sm:text-xl xl:text-[25px] justify-center self-stretch mt-[-1.00px] font-card-h2 font-[number:var(--card-h2-font-weight)] text-white text-center tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
                             Batch Payment Successful
                           </div>
 
@@ -356,11 +355,11 @@ export const BankingSection = (): JSX.Element => {
                   <div className="flex mr-[0.3px] flex-1 max-h-[185px] flex-col w-full items-start gap-4 sm:gap-6 pt-0 pb-4 sm:pb-6 px-4 sm:px-6">
                     <div className="w-[80%] mx-auto h-[2px] bg-gradient-to-r from-transparent via-white to-transparent" />
                     <TextFade direction="up" className="flex flex-col items-start self-stretch w-full gap-2">
-                      <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-lg sm:text-xl xl:text-2xl tracking-[0] leading-[31.2px]">
-                        AI-Powered Intelligence
+                      <h3 className="self-stretch [font-family:'SF_Pro-Bold',Helvetica] font-bold text-white text-lg sm:text-xl xl:text-2xl tracking-[0] leading-[25px] sm:leading-[31.2px]">
+                        Batch Payments <br/> for Teams
                       </h3>
                       <p className="self-stretch [font-family:'SF_Pro-Regular',Helvetica] font-normal text-zinc-400 text-sm sm:text-base tracking-[0] leading-6">
-                        Get paid like a local in every major market. No more losing clients to "international transfer fees."
+                        Pay 50 contractors in 20 countries with one click. Your Thursday evening just got freed up.
                       </p>
                     </TextFade>
                   </div>

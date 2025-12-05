@@ -25,18 +25,18 @@ export const StatsSection = (): JSX.Element => {
   return (
     <section className="relative w-full min-h-screen overflow-visible bg-app-background">
       <img
-        className="absolute top-0 left-0 object-cover w-full h-full md:object-fill"
+        className="absolute top-0 left-0 object-contain w-full h-auto sm:h-full md:object-fill"
         alt="Hero"
         src="/FeatureSection/hero.png"
       />
 
       <div className="relative z-10 flex flex-col items-center justify-center w-full min-h-screen px-4 sm:px-6 md:px-8">
         <div
-          className="flex items-center justify-center flex-1 py-20 md:py-0"
+          className="flex items-center justify-center flex-1 pb-10 sm:pb-20 pt-20  md:py-0"
           data-aos="fade-up"
           data-aos-duration="1500"
         >
-          <div className="flex flex-col items-center gap-4 mt-20 md:gap-5">
+          <div className="flex flex-col items-center gap-0 sm:gap-4 mt-20 md:gap-5">
             <TextFade direction="up">
             <h1 className="w-full max-w-[972px] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-black text-transparent text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-center tracking-none leading-tight md:leading-[72.8px] pb-2 px-4">
               Business Banking That Scales With You
@@ -50,7 +50,7 @@ export const StatsSection = (): JSX.Element => {
           </p>
               
             </TextFade>
-            <div className="flex flex-col items-center w-full gap-4 mt-10 sm:gap-6 md:flex-row md:gap-6 lg:gap-8 xl:flex-row xl:gap-8">
+            <div className="flex flex-col items-center w-full gap-2 mt-4 sm:mt-10 sm:gap-6 md:flex-row md:gap-6 lg:gap-8 xl:flex-row xl:gap-8">
           {statsData.map((stat, index) => (
             <Card
               key={index}

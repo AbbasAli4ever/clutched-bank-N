@@ -83,9 +83,9 @@ const IconComponent = ({ type }: { type: "filledTick" | "tick" | "cross" }) => {
 
 export const TableSection = (): JSX.Element => {
   return (
-    <div className="flex flex-col items-start w-full gap-8 px-4 py-16 md:gap-10 lg:gap-12 sm:px-6 md:px-10 lg:px-16 xl:px-20 sm:py-20 md:py-28 lg:py-32 xl:py-40">
+    <div className="flex flex-col items-start w-full gap-8 px-4 py-8 md:gap-10 lg:gap-12 sm:px-6 md:px-10 lg:px-16 xl:px-20 sm:py-20 md:py-28 lg:py-32 xl:py-40">
       <div className="flex flex-col items-center gap-4 md:gap-5 lg:gap-6 w-full max-w-[1280px] mx-auto">
-        <TextFade direction="up" className="relative flex items-center justify-center w-full max-w-[90%] sm:max-w-[500px] pb-1 mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-semibold text-transparent text-[28px] sm:text-[32px] md:text-[36px] lg:text-[42px] xl:text-[46px] text-center tracking-[0.92px] leading-[1.15]">
+        <TextFade direction="up" className="relative flex items-center justify-center w-full max-w-[90%] sm:max-w-[500px] pb-1 mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-domaine-display font-semibold text-transparent text-[24px] sm:text-[32px] md:text-[36px] lg:text-[42px] xl:text-[46px] text-center tracking-[0.92px] leading-[1.15]">
           How We Stack Up Against Old-School Banking
         </TextFade>
 

@@ -25,16 +25,16 @@ const securityFeatures = [
 
 export const InsuranceSection = (): JSX.Element => {
   return (
-    <div className="relative flex flex-col items-start w-full gap-12 px-6 py-16 mx-auto max-w-[1200px] xl:max-w-[1450px] xl:flex-row xl:items-center xl:gap-20 xl:px-20 xl:py-40">
+    <div className="relative flex flex-col items-start w-full gap-6 sm:gap-12 px-6 py-4 sm:py-16 mx-auto max-w-[1200px] xl:max-w-[1450px] xl:flex-row xl:items-center xl:gap-20 xl:px-20 xl:py-40">
       <div className="flex flex-col w-full xl:w-[617px] items-start gap-6 rounded-[30px]">
         <TextFade direction="up" className="flex flex-col gap-4">
           <div className="mt-[-1.00px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-transparent text-3xl leading-[1.2] sm:text-4xl xl:text-[46px] xl:leading-[51.4px]">
             <span className="text-white tracking-[0]">
               Protected Like a{" "}
               <span className="text-[#e9c986] tracking-[0]">
-                Fortune <br /> 500.{" "}
+                Fortune <br className="hidden sm:block"/> 500.{" "}
               </span>
-              Accessible Like a <br /> Startup.
+              Accessible Like a <br className="hidden sm:block"/> Startup.
             </span>
           </div>
           <div className="relative flex items-center justify-center flex-1 mt-[-1.00px] font-p1 font-[number:var(--p1-font-weight)] text-[#ffffffb2] text-base sm:text-lg xl:text-[18px] tracking-[var(--p1-letter-spacing)] leading-[1.7] xl:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
@@ -46,7 +46,7 @@ export const InsuranceSection = (): JSX.Element => {
         </TextFade>
       </div>
 
-      <div className="flex flex-col items-start flex-1 w-full gap-8">
+      <div className="flex flex-col items-start flex-1 w-full gap-4 sm:gap-8">
         {securityFeatures.map((feature, index) => (
           <Card
             key={index}

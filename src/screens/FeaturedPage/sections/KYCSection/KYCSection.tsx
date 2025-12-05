@@ -55,14 +55,14 @@ export const KYCSection = (): JSX.Element => {
   }, []);
 
   const renderCard = (card: CryptoCard): JSX.Element => (
-    <div className="w-full max-w-[405.33px] h-auto md:h-[509px] mx-auto rounded-[30px]">
+    <div className="w-full max-w-[405.33px] h-[450px] md:h-[509px] mx-auto rounded-[30px]">
       {card.isDark ? (
         <Card className="flex flex-col mx-auto w-full border border-[#414448] h-full items-center gap-6 px-4 md:px-6 py-0 rounded-[30px] overflow-hidden  [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),url(/FeatureSection/security-card-2.png)_50%_50%_/_cover,linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]">
           <CardContent className="flex flex-col items-center justify-between w-full h-full p-0">
             <div className="flex flex-col items-start w-full gap-4 px-6 py-8 md:px-8 md:py-12">
               <TextFade direction="up" className="flex flex-col w-full gap-3">
                 <div
-                  className="relative self-stretch mt-[-1.00px] [font-family:'SF_Pro-Semibold',Helvetica] font-normal text-white text-2xl md:text-[32px] text-center tracking-[0] leading-[1.25] md:leading-[41.6px]"
+                  className="relative self-stretch mt-[-1.00px] [font-family:'SF_Pro-Semibold',Helvetica] font-normal text-white text-xl md:text-[32px] text-center tracking-[0] leading-[1.25] md:leading-[41.6px]"
                   style={{ whiteSpace: "pre-line" }}
                 >
                   {card.title}
@@ -99,16 +99,16 @@ export const KYCSection = (): JSX.Element => {
             </TextFade>
           </div>
 
-          <div className="flex-col w-full max-w-[342px] h-auto md:h-[348px] items-center gap-[19.42px] p-[25.9px] md:top-[236px] md:left-[calc(50.00%_-_171px)] rounded-[24.28px] border-[none] shadow-[-29px_-31px_55px_#88888833] [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)] relative md:absolute flex before:content-[''] before:absolute before:inset-0 before:p-[0.81px] before:rounded-[24.28px] before:[background:linear-gradient(113deg,rgba(66,69,73,1)_0%,rgba(66,69,73,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none mx-auto mt-32 md:mt-0">
-            <div className="flex flex-col items-center gap-[12.95px] w-full">
-              <div className="flex h-[128.68px] items-start justify-between p-4 w-full bg-[#1e1e1e] rounded-[16.19px]">
-                <div className="flex flex-col w-[155.39px] items-start gap-[19.42px]">
-                  <div className="relative flex items-center justify-center self-stretch mt-[-0.81px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-[9.7px] tracking-[0.81px] leading-[12.6px]">
+          <div className="flex-col w-full max-w-[342px] h-auto md:h-[348px] items-center gap-[19.42px] p-[25.9px] top-20 md:top-[236px] md:left-[calc(50.00%_-_171px)] rounded-[24.28px] border-[none] shadow-[-29px_-31px_55px_#88888833] [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)] relative md:absolute flex before:content-[''] before:absolute before:inset-0 before:p-[0.81px] before:rounded-[24.28px] before:[background:linear-gradient(113deg,rgba(66,69,73,1)_0%,rgba(66,69,73,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none mx-auto mt-32 md:mt-0">
+            <div className="flex flex-col items-center justify-center gap-[5.95px] w-full">
+              <div className="flex h-[98.68px] items-start justify-between p-4 w-full bg-[#1e1e1e] rounded-[16.19px]">
+                <div className="flex flex-col w-[155.39px] items-start gap-[2.42px]">
+                  <div className="relative flex items-start justify-start self-stretch mt-[-0.81px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-[9.7px] tracking-[0.81px] leading-[12.6px]">
                     Swap
                   </div>
 
-                  <div className="flex flex-col items-start gap-[9.71px] w-full">
-                    <div className="relative flex items-center justify-center self-stretch mt-[-0.81px] [font-family:'SF_Pro-Bold',Helvetica] font-normal text-transparent text-2xl tracking-[-0.48px] leading-[42.1px]">
+                  <div className="flex flex-col items-start gap-[2.71px] w-full">
+                    <div className="relative flex items-center gap-1 justify-satrt self-stretch mt-[-0.81px] [font-family:'SF_Pro-Bold',Helvetica] font-normal text-transparent text-2xl tracking-[-0.48px] leading-[42.1px]">
                       <span className="font-bold text-[#f9eadb] tracking-[-0.12px]">
                         0.0043{" "}
                       </span>
@@ -152,14 +152,14 @@ export const KYCSection = (): JSX.Element => {
                 </div>
               </div>
 
-              <div className="flex h-[128.68px] items-start justify-between p-4 w-full bg-[#1e1e1e] rounded-[16.19px]">
-                <div className="flex flex-col w-[155.39px] items-start gap-[19.42px]">
-                  <div className="relative flex items-center justify-center self-stretch mt-[-0.81px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-[9.7px] tracking-[0.81px] leading-[12.6px]">
+              <div className="flex h-[98.68px] items-start justify-between p-4 w-full bg-[#1e1e1e] rounded-[16.19px]">
+                <div className="flex flex-col w-[155.39px] items-start gap-[2.42px]">
+                  <div className="relative flex items-start justify-start self-stretch mt-[-0.81px] [font-family:'SF_Pro-Regular',Helvetica] font-normal text-[#d9b469] text-[9.7px] tracking-[0.81px] leading-[12.6px]">
                     Get
                   </div>
 
-                  <div className="flex flex-col items-start gap-[9.71px] w-full">
-                    <div className="relative flex items-center justify-center self-stretch mt-[-0.81px] [font-family:'SF_Pro-Bold',Helvetica] font-normal text-transparent text-2xl tracking-[-0.48px] leading-[42.1px]">
+                  <div className="flex flex-col items-start gap-[2.71px] w-full">
+                    <div className="relative flex items-center gap-1 justify-start self-stretch mt-[-0.81px] [font-family:'SF_Pro-Bold',Helvetica] font-normal text-transparent text-2xl tracking-[-0.48px] leading-[42.1px]">
                       <span className="font-bold text-[#f9eadb] tracking-[-0.12px]">
                         447.71{" "}
                       </span>
@@ -169,7 +169,7 @@ export const KYCSection = (): JSX.Element => {
                       </span>
                     </div>
 
-                    <div className="relative flex items-center justify-center self-stretch [font-family:'SF_Pro-Light',Helvetica] font-normal text-transparent text-xs tracking-[0] leading-[19.4px]">
+                    <div className="relative flex items-center justify-start self-stretch [font-family:'SF_Pro-Light',Helvetica] font-normal text-transparent text-xs tracking-[0] leading-[19.4px]">
                       <span className="font-light text-[#c4c4c4]">
                         Available:
                       </span>
@@ -203,9 +203,9 @@ export const KYCSection = (): JSX.Element => {
                 </div>
               </div>
 
-              <div className="inline-flex items-center justify-center gap-[11.62px] p-[11.62px] bg-[#f9eadb] rounded-[63.94px] border-[10.52px] border-solid border-[#121212] relative -mt-10 md:mt-0 md:absolute md:top-[110px] md:left-1/2 md:-translate-x-1/2">
+              <div className="inline-flex items-center justify-center gap-[11.62px] p-[5.62px] bg-[#f9eadb] rounded-[63.94px] border-[5.52px] border-solid border-[#121212] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
                 <img
-                  className="relative w-[27.9px] h-[27.9px]"
+                  className="relative w-[10.9px] h-[10.9px]"
                   alt="Convert"
                   src="/FeatureSection/convert.svg"
                 />
@@ -251,7 +251,7 @@ export const KYCSection = (): JSX.Element => {
         <div className="flex flex-col items-center gap-6 w-full max-w-[1280px] mx-auto">
           <TextFade
             direction="up"
-            className="flex flex-col items-center justify-between w-full gap-8 text-center lg:flex-row lg:items-start lg:gap-16 lg:text-left"
+            className="flex flex-col items-start justify-between w-full gap-8 text-start sm:text-center lg:flex-row lg:items-start lg:gap-16 lg:text-left"
           >
             <div className="mt-[-1.00px] w-auto lg:w-[480px] [text-shadow:4px_4px_20px_#b2862d66] font-domaine-display font-semibold text-transparent text-3xl md:text-[46px] leading-[1.2] md:leading-[51.4px]">
               <span className="text-white tracking-[0]">
@@ -265,20 +265,16 @@ export const KYCSection = (): JSX.Element => {
               </span>
             </div>
             <div className="relative flex items-center justify-center flex-1 mt-[-1.00px] font-p1 font-[number:var(--p1-font-weight)] text-[#ffffffb2] text-base md:text-xl tracking-[var(--p1-letter-spacing)] leading-relaxed md:leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
-              Powered by Fireblocks - the same custody technology used by major
-              exchanges and banks - your crypto is protected by military-grade
-              security while staying accessible in seconds.
+              Owered by Fireblocks—the same custody technology used by major exchanges and banks—your crypto is protected by military-grade security while staying accessible in seconds.
               <br />
               <br />
-              Trade Bitcoin, Ethereum, USDC, and USDT directly from your
-              business account. No separate apps. No complex wallets. Just
-              simple, secure digital asset management.
+              Trade Bitcoin, Ethereum, USDC, and USDT directly from your business account. No separate apps. No complex wallets. Just simple, secure digital asset management.
             </div>
           </TextFade>
         </div>
 
         <div className="w-full">
-          <div className="flex flex-col items-center w-full gap-6 md:hidden">
+          <div className="flex flex-col items-center w-full gap-2 md:hidden">
             {cryptoCards.map((card, index) => (
               <div key={index} className="flex justify-center w-full">
                 {renderCard(card)}

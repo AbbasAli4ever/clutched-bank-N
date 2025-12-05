@@ -87,9 +87,9 @@ export const GridSection = (): JSX.Element => {
     };
   }, []);
   return (
-    <div  ref={sectionRef} className="inline-flex items-start w-full gap-6 px-4 py-20 md:gap-8 sm:px-6 md:px-12 lg:px-16 xl:px-20 md:py-32 xl:py-40">
-      <div className="flex flex-col lg:flex-row w-full max-w-[1291.67px] mx-auto items-start gap-6 md:gap-8">
-        <div className="flex flex-col w-full lg:w-[409px] h-auto lg:h-[632px] items-start gap-6 md:gap-8">
+    <div  ref={sectionRef} className="inline-flex items-start w-full gap-6 px-4 py-5 sm:py-20 md:gap-8 sm:px-6 md:px-12 lg:px-16 xl:px-20 md:py-32 xl:py-40">
+      <div className="flex flex-col lg:flex-row w-full max-w-[1291.67px] mx-auto items-start gap-0 sm:gap-6 md:gap-8">
+        <div className="flex flex-col w-full lg:w-[409px] h-[590px] sm:h-auto lg:h-[632px] items-start gap-6 md:gap-8">
           <Card className="justify-center border border-[#424549] self-stretch w-full h-[65%] rounded-[20px] flex flex-col items-center gap-6 p-6 [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]" data-aos="fade-right" data-aos-duration="1200">
             <CardContent className="flex flex-col w-full gap-6 p-0">
               <div className="inline-flex items-center justify-center gap-[11.63px]">
@@ -138,7 +138,7 @@ export const GridSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <div className="card-moving-border w-full h-[240px] lg:h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="200">
+          <div className="card-moving-border w-full h-[150px] lg:h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="200">
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
               <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
@@ -149,7 +149,7 @@ export const GridSection = (): JSX.Element => {
                     format={{ trailingZeroDisplay: "stripIfInteger" }}
                     suffix="%"
                   />
-                  <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-white text-xs lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
+                  <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 [font-family:'SF_Pro-Regular',Helvetica] font-normal text-white text-lg lg:text-xs xl:text-base text-center tracking-[0] leading-[normal] whitespace-nowrap">
                   Cashback On All Spending
                 </div>
                 </div>
@@ -161,14 +161,14 @@ export const GridSection = (): JSX.Element => {
         </div>
 <div className="rounded-[36px] p-[6px] bg-[linear-gradient(to_bottom_left,#F2ECDB,#999999)] w-full lg:w-auto" data-aos="zoom-in" data-aos-duration="1500">
         <img
-          className="w-full lg:w-[400px] h-[400px] md:h-[500px] lg:h-[620px] rounded-[30px] object-cover"
+          className="w-full lg:w-[400px] h-[500px] md:h-[500px] lg:h-[620px] rounded-[30px] object-cover"
           alt="Rectangle"
           src="/FeatureSection/rectangle-34624552.png"
         />
 </div>
 
         <div className="flex flex-col w-full lg:w-[409.33px] h-auto lg:h-[632px] items-start gap-6 md:gap-8">
-              <div className="card-moving-border w-full h-[240px] lg:h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="100">
+              <div className="card-moving-border mt-5 sm:mt-0 w-full h-[150px] lg:h-[38%] rounded-[30px] speed-normal pt-[1px] px-[1px] shadow-[0px_6px_4px_-2px_#f2cca6]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="100">
           <Card className="w-full h-full rounded-[30px] backdrop-blur-[77px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(77px)_brightness(100%)] bg-[linear-gradient(116deg,rgba(80,44,12,1)_0%,rgba(163,106,51,1)_47%,rgba(238,217,136,1)_100%)] border-0">
             <CardContent className="relative w-full h-full p-0">
               <TextFade direction="up" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 lg:gap-1 xl:gap-3 w-[172px]">
@@ -189,10 +189,10 @@ export const GridSection = (): JSX.Element => {
           </Card>
         </div>
 
-          <Card className="justify-center border border-[#424549] self-stretch w-full h-[65%] rounded-[20px] flex flex-col items-center gap-6 p-6 [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),url(/FeatureSection/security-card-2.png)_50%_50%_/_cover,linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="300">
+          <Card className="justify-center border border-[#424549] self-stretch w-full h-[400px] sm:h-[65%] rounded-[20px] flex flex-col items-center gap-6 p-6 [background:radial-gradient(50%_50%_at_3%_0%,rgba(255,255,255,0)_0%,rgba(0,0,0,0.08)_25%,rgba(0,0,0,0.5)_100%),linear-gradient(180deg,rgba(36,36,36,1)_0%,rgba(0,0,0,0.5)_100%),url(/FeatureSection/security-card-2.png)_50%_50%_/_cover,linear-gradient(139deg,rgba(37,37,37,1)_0%,rgba(27,27,27,1)_51%,rgba(38,38,38,1)_93%)]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="300">
             <CardContent className="flex flex-col w-full gap-6 p-0">
               <TextFade direction="up" className="flex flex-col items-center w-full gap-2">
-                <div className="relative flex items-center justify-center self-stretch mt-[-1.00px] text-white text-[25px] text-center tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
+                <div className="relative flex items-center justify-center self-stretch mt-[-1.00px] text-white text-[30px] sm:text-[25px] text-center tracking-[var(--card-h2-letter-spacing)] leading-[var(--card-h2-line-height)] [font-style:var(--card-h2-font-style)]">
                   Batch Payment Successful
                 </div>
 

@@ -15,7 +15,7 @@ const useCases = [
     title: "Crypto\nCompanies",
     description:
       "Traditional banks won't touch you. We embrace you. Trade and custody crypto alongside fiat. Instant conversions. Institutional security. Full compliance built-in.",
-    bgImage: "url(../frame-2147224387.png)",
+    bgImage: "url(../Frame-New.png)",
   },
   {
     title: "Digital\nAgencies",
@@ -24,17 +24,17 @@ const useCases = [
     bgImage: "url(../frame-2147224386.png)",
   },
   {
+    title: "Supply\nChain",
+    description:
+      "Multi-currency support for global expansion and multi-user accounts with granular permissions to manage a growing, international team.",
+    bgImage: "url(../Frame-New2.png)",
+  },
+  {
     title: "Contractors &\nFreelancers",
     description:
       "Separate personal and business finances effortlessly. Get paid faster with local account details worldwide. Track expenses automatically for tax time.",
     bgImage: "url(../frame-2147224389.png)",
-  },
-  {
-    title: "Supply\nChain",
-    description:
-      "Multi-currency support for global expansion and multi-user accounts with granular permissions to manage a growing, international team.",
-    bgImage: "url(../frame-2147224388.png)",
-  },
+  }, 
   {
     title: "Global\nCommerce",
     description:

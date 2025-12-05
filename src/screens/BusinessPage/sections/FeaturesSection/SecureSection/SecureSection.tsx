@@ -4,7 +4,7 @@ import { Card, CardContent } from "../../../../../components/ui/card";
 
 export const SecureSection = (): JSX.Element => {
   return (
-    <div className="flex flex-col w-full max-w-[1400px] items-start gap-2.5 px-4 sm:px-6 md:px-10 lg:px-16 xl:px-20 py-10 sm:py-16 md:py-24 lg:py-32 xl:py-40 relative">
+    <div className="flex flex-col w-full max-w-[1400px] items-start gap-2.5 px-4 sm:px-6 md:px-10 lg:px-16 xl:px-20 py-2 sm:py-16 md:py-24 lg:py-32 xl:py-40 relative">
       <Card className="relative w-full rounded-[30px] sm:rounded-[40px] md:rounded-[50px] lg:rounded-[60px] xl:rounded-[70px] overflow-hidden shadow-[inset_0px_4px_157px_#e5cc7c] bg-[linear-gradient(116deg,rgba(255,255,255,1)_0%,rgba(255,241,227,1)_100%)] border-0">
         <CardContent className="relative w-full h-auto min-h-[400px] sm:min-h-[500px] md:min-h-[600px] lg:h-[650px] xl:h-[678px] p-0">
           {/* Decorative images - hidden on mobile and small screens */}
@@ -27,7 +27,7 @@ export const SecureSection = (): JSX.Element => {
           />
 
           {/* Phone mockup section */}
-          <div className="relative mx-auto my-8 sm:my-10 md:my-12 lg:absolute lg:top-[calc(50.00%_-_259px)] lg:left-auto lg:right-8 xl:left-[684px] w-[280px] h-[290px] sm:w-[320px] sm:h-[330px] md:w-[400px] md:h-[410px] lg:w-[480px] lg:h-[490px] xl:w-[516px] xl:h-[518px] bg-black rounded-[25px] sm:rounded-[30px] md:rounded-[35px] xl:rounded-[40px] overflow-hidden">
+          <div className="relative mx-auto mt-8 mb-4 sm:my-10 md:my-12 lg:absolute lg:top-[calc(50.00%_-_259px)] lg:left-auto lg:right-8 xl:left-[684px] w-[280px] h-[290px] sm:w-[320px] sm:h-[330px] md:w-[400px] md:h-[410px] lg:w-[480px] lg:h-[490px] xl:w-[516px] xl:h-[518px] bg-black rounded-[25px] sm:rounded-[30px] md:rounded-[35px] xl:rounded-[40px] overflow-hidden">
             <img
               className="absolute top-0 left-1/2 -translate-x-1/2 lg:left-24 lg:translate-x-0 w-[230px] h-[260px] sm:w-[270px] sm:h-[300px] md:w-[350px] md:h-[390px] lg:w-[400px] lg:h-[450px] xl:w-[420px] xl:h-[473px]"
               alt="Group"
