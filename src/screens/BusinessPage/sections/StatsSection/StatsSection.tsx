@@ -32,7 +32,7 @@ export const StatsSection = (): JSX.Element => {
 
       <div className="relative z-10 flex flex-col items-center justify-center w-full min-h-screen px-4 sm:px-6 md:px-8">
         <div
-          className="flex items-center justify-center flex-1 pb-10 sm:pb-20 pt-20  md:py-0"
+          className="flex items-center justify-center flex-1 pb-10 sm:pb-20 pt-8 sm:pt-20  md:py-0"
           data-aos="fade-up"
           data-aos-duration="1500"
         >
@@ -45,7 +45,7 @@ export const StatsSection = (): JSX.Element => {
 
             <TextFade direction="up" className="flex flex-col items-center flex-1 gap-6 md:gap-8">
             <p className="max-w-[500px] flex items-center justify-center w-full font-p1 font-[number:var(--p1-font-weight)] text-c-4c-4c-4 text-[length:var(--p1-font-size)] text-center tracking-[var(--p1-letter-spacing)] leading-[var(--p1-line-height)] [font-style:var(--p1-font-style)]">
-            From solo entrepreneurs to enterprise teams—banking that grows
+            From solo entrepreneurs to enterprise teams banking that grows
             without the growing pains.
           </p>
               

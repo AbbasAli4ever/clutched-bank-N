@@ -48,8 +48,8 @@ export const RoiSection = (): JSX.Element => {
       </div>
 
       <div className="relative w-full px-6 py-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 sm:py-12 md:py-16 xl:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 md:gap-16 lg:gap-24 xl:gap-[600px] w-full max-w-[1280px] mx-auto">
-          <div className="flex flex-col items-start gap-8 sm:gap-10 md:gap-12 xl:gap-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-12 md:gap-16 lg:gap-24 xl:gap-[600px] w-full max-w-[1280px] mx-auto">
+          <div className="flex flex-col items-start gap-10 sm:gap-10 md:gap-12 xl:gap-16">
             {roiStats.slice(0, 2).map((stat, index) => (
               <div
                 key={index}
@@ -77,7 +77,7 @@ export const RoiSection = (): JSX.Element => {
             ))}
           </div>
 
-          <div className="flex flex-col items-start gap-8 sm:gap-10 md:gap-12 xl:gap-16">
+          <div className="flex flex-col items-start gap-10 sm:gap-10 md:gap-12 xl:gap-16">
             {roiStats.slice(2, 4).map((stat, index) => (
               <div
                 key={index}
